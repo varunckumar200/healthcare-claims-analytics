@@ -1,0 +1,11 @@
+member_id,line_of_business,state
+1001,Medicaid,NV
+1002,Medicaid,NV
+1003,Medicare Advantage,FL
+1004,Medicare Advantage,FL
+1005,Commercial,GA
+1006,Commercial,GA
+1007,Medicaid,TX
+1008,Medicaid,TX
+1009,Commercial,NY
+1010,Medicare Advantage,CA
