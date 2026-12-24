@@ -1,18 +1,33 @@
 -- Project: Integrated Health Insurance Claims Analytics
--- Purpose: Create foundational tables for healthcare claims analysis
+-- Purpose: Create tables for members, enrollment, and healthcare claims
 -- Database: SQLite
 
--- 1. Create member enrollment table
-CREATE TABLE members (
+PRAGMA foreign_keys = ON;
+
+-- 1. Member information: one row per member
+CREATE TABLE IF NOT EXISTS members (
     member_id INTEGER PRIMARY KEY,
-    line_of_business TEXT NOT NULL,
-    state TEXT NOT NULL,
-    enrollment_month TEXT NOT NULL,
-    member_months INTEGER NOT NULL
+    line_of_business TEXT NOT NULL
+        CHECK (line_of_business IN (
+            'Medicaid',
+            'Medicare Advantage',
+            'Commercial'
+        )),
+    state TEXT NOT NULL
 );
 
--- 2. Create healthcare claims table
-CREATE TABLE claims (
+-- 2. Monthly enrollment: one row per member per month
+CREATE TABLE IF NOT EXISTS member_enrollment (
+    member_id INTEGER NOT NULL,
+    enrollment_month TEXT NOT NULL,
+    member_months REAL NOT NULL
+        CHECK (member_months > 0 AND member_months <= 1),
+    PRIMARY KEY (member_id, enrollment_month),
+    FOREIGN KEY (member_id) REFERENCES members(member_id)
+);
+
+-- 3. Healthcare claims: one row per claim
+CREATE TABLE IF NOT EXISTS claims (
     claim_id INTEGER PRIMARY KEY,
     member_id INTEGER NOT NULL,
     service_date TEXT NOT NULL,
@@ -20,6 +35,7 @@ CREATE TABLE claims (
     service_category TEXT NOT NULL,
     incurred_amount REAL NOT NULL,
     paid_amount REAL NOT NULL,
-    claim_status TEXT NOT NULL,
+    claim_status TEXT NOT NULL
+        CHECK (claim_status IN ('Paid', 'Pending')),
     FOREIGN KEY (member_id) REFERENCES members(member_id)
 );
