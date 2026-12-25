@@ -25,32 +25,62 @@ The project uses SQL and SQLite to perform data validation, claims analysis, uti
 
 All data are synthetic and were generated for educational and portfolio purposes.
 
-## 2. Project Structure
+## 2. Dataset and Data Sources
+
+This project uses a synthetic healthcare claims dataset generated using Python. No actual member information, patient records, or proprietary health plan data were used.
+
+The dataset consists of three CSV files:
+
+| Dataset | Description | Records |
+|---|---|---:|
+| `members.csv` | Member-level information, including line of business and state | 2,000 |
+| `member_enrollment.csv` | Monthly enrollment records for each member during 2025 | 24,000 |
+| `claims.csv` | Healthcare claims containing service dates, payment information, service categories, and incurred amounts | 30,000 |
+
+**Data characteristics:**
+
+- Reporting period: January–December 2025.
+- Lines of business: Commercial, Medicaid, and Medicare Advantage.
+- Geographic coverage: Eight states.
+- Claims service categories: Inpatient, Professional, Outpatient, and Pharmacy.
+- All records were generated programmatically using Python with a fixed random seed to support reproducibility.
+
+**Data source:** Original synthetic data generated specifically for this portfolio project. No external claims dataset was used.
+
+## 3. Project Structure
 
 ```text
-SQL/
+healthcare-claims-analytics/
 │
-├── README.md
+├── SQL/
+│   ├── README.md
+│   └── scripts/
+│       ├── 01_create_tables.sql
+│       ├── 02_data_quality_checks.sql
+│       ├── 03_claims_pmpm_by_lob.sql
+│       ├── 04_claims_utilization_by_lob.sql
+│       ├── 05_average_cost_by_category.sql
+│       ├── 06_cost_share_by_category.sql
+│       ├── 07_monthly_claims_trends.sql
+│       ├── 08_monthly_claims_pmpm.sql
+│       ├── 09_paid_vs_incurred.sql
+│       ├── 10_paid_claims_development.sql
+│       ├── 11_cumulative_paid_percentages.sql
+│       ├── 12_arithmetic_average_development_factors.sql
+│       ├── 13_volume_weighted_development_factors.sql
+│       ├── 14_cumulative_development_factors.sql
+│       └── 15_illustrative_unpaid_claims.sql
 │
-└── scripts/
-    ├── 01_create_tables.sql
-    ├── 02_data_quality_checks.sql
-    ├── 03_claims_pmpm_by_lob.sql
-    ├── 04_claims_utilization_by_lob.sql
-    ├── 05_average_cost_by_category.sql
-    ├── 06_cost_share_by_category.sql
-    ├── 07_monthly_claims_trends.sql
-    ├── 08_monthly_claims_pmpm.sql
-    ├── 09_paid_vs_incurred.sql
-    ├── 10_paid_claims_development.sql
-    ├── 11_cumulative_paid_percentages.sql
-    ├── 12_arithmetic_average_development_factors.sql
-    ├── 13_volume_weighted_development_factors.sql
-    ├── 14_cumulative_development_factors.sql
-    └── 15_illustrative_unpaid_claims.sql
+├── Python/
+│   └── 01_generate_synthetic_data.py
+│
+└── data/
+    ├── members.csv
+    ├── member_enrollment.csv
+    └── claims.csv
 ```
 
-## 3. Data Quality and Validation
+## 4. Data Quality and Validation
 
 Data quality checks were performed to identify missing records, duplicate records, invalid amounts, inconsistent statuses, and date-related issues.
 
@@ -77,9 +107,9 @@ Data quality checks were performed to identify missing records, duplicate record
 
 The validation checks returned no identified data quality exceptions in the generated dataset.
 
-## 4. Claims Analytics
+## 5. Claims Analytics
 
-### 4.1 Incurred Claims PMPM
+### 5.1 Incurred Claims PMPM
 
 Incurred claims per member per month (PMPM) were calculated by dividing total incurred claims by total member months.
 
@@ -89,7 +119,7 @@ Incurred claims per member per month (PMPM) were calculated by dividing total in
 | Medicaid | $50,290,101.33 | 7,908 | $6,359.40 |
 | Medicare Advantage | $49,021,102.29 | 7,956 | $6,161.53 |
 
-### 4.2 Claims Utilization
+### 5.2 Claims Utilization
 
 Claims utilization was calculated as the number of claims per 1,000 member months.
 
@@ -101,7 +131,7 @@ Claims utilization was calculated as the number of claims per 1,000 member month
 
 This metric measures claim volume relative to enrollment. It does not represent unique members, visits, or individual services.
 
-### 4.3 Average Incurred Cost by Service Category
+### 5.3 Average Incurred Cost by Service Category
 
 Average incurred claim cost was calculated by dividing total incurred claims by the number of claims in each service category.
 
@@ -112,7 +142,7 @@ Average incurred claim cost was calculated by dividing total incurred claims by 
 | Outpatient | 7,470 | $37,317,001.49 | $4,995.58 |
 | Pharmacy | 7,622 | $37,944,254.65 | $4,978.25 |
 
-### 4.4 Incurred Claims Cost Distribution
+### 5.4 Incurred Claims Cost Distribution
 
 The share of total incurred claims was calculated for each service category.
 
@@ -126,7 +156,7 @@ The share of total incurred claims was calculated for each service category.
 
 The total is 99.99% due to rounding.
 
-### 4.5 Monthly Claims Trends
+### 5.5 Monthly Claims Trends
 
 Monthly incurred claims were summarized by service month and line of business for January through December 2025.
 
@@ -134,13 +164,13 @@ The analysis provides a monthly view of incurred claims and supports comparisons
 
 The dataset was generated randomly and does not intentionally incorporate seasonality, utilization changes, or other real-world claims patterns. Therefore, observed monthly differences should not be interpreted as evidence of actual seasonal trends.
 
-### 4.6 Monthly Incurred Claims PMPM
+### 5.6 Monthly Incurred Claims PMPM
 
 Monthly incurred claims PMPM was calculated by dividing monthly incurred claims by the corresponding monthly member months for each line of business.
 
 This analysis demonstrates how claims costs can be monitored relative to enrollment over time.
 
-## 5. Paid Versus Incurred Claims
+## 6. Paid Versus Incurred Claims
 
 Paid and incurred claims were compared by line of business. Unpaid claims were calculated as incurred claims minus paid claims.
 
@@ -152,9 +182,9 @@ Paid and incurred claims were compared by line of business. Unpaid claims were c
 
 The unpaid amounts represent the difference between incurred and paid claims in the synthetic dataset. They should not be interpreted as a complete estimate of IBNR or ultimate claims liabilities.
 
-## 6. Claims Development Analysis
+## 7. Claims Development Analysis
 
-### 6.1 Paid Claims Development Triangle
+### 7.1 Paid Claims Development Triangle
 
 A paid claims development triangle was constructed using service month as the claim cohort and the number of months between service and payment as the development period.
 
@@ -166,7 +196,7 @@ The analysis includes:
 
 The resulting triangle contains 84 cohort-development observations.
 
-### 6.2 Cumulative Paid Claims Percentages
+### 7.2 Cumulative Paid Claims Percentages
 
 Cumulative paid claims percentages were calculated by dividing cumulative paid claims at each development period by the cumulative paid claims observed at development month 6 for the corresponding cohort.
 
@@ -184,7 +214,7 @@ For example, the January 2025 cohort had the following cumulative paid percentag
 
 These percentages are based on the maximum observed development period in the dataset, not a separately established ultimate claims amount.
 
-### 6.3 Arithmetic Average Development Factors
+### 7.3 Arithmetic Average Development Factors
 
 Arithmetic average age-to-age development factors were calculated by averaging the individual cohort development factors for each development interval.
 
@@ -199,7 +229,7 @@ Each eligible cohort receives equal weight in the arithmetic average.
 | 4–5 | 1.2520 |
 | 5–6 | 1.0872 |
 
-### 6.4 Volume-Weighted Development Factors
+### 7.4 Volume-Weighted Development Factors
 
 Volume-weighted age-to-age development factors were calculated by dividing the sum of cumulative paid claims at the later development period by the sum of cumulative paid claims at the earlier development period.
 
@@ -214,7 +244,7 @@ This approach gives greater weight to cohorts with larger cumulative paid claim 
 | 4–5 | 1.2518 |
 | 5–6 | 1.0869 |
 
-### 6.5 Cumulative Development Factors
+### 7.5 Cumulative Development Factors
 
 Cumulative development factors (CDFs) were calculated by multiplying the applicable volume-weighted age-to-age factors from each development period through development month 6.
 
@@ -230,7 +260,7 @@ Cumulative development factors (CDFs) were calculated by multiplying the applica
 
 The development month 6 CDF is 1.0000 because no additional development periods are included beyond month 6.
 
-## 7. Illustrative Unpaid Claims Development
+## 8. Illustrative Unpaid Claims Development
 
 An additional SQL analysis estimates illustrative additional paid claims development by line of business.
 
@@ -274,7 +304,7 @@ The analysis produced 18 projection results, representing six projection cohorts
 - Development factors are pooled across the three lines of business rather than calculated separately for each line of business.
 - The analysis estimates additional paid claims development relative to payments observed at the valuation date. It is not a production IBNR calculation or a complete estimate of ultimate claims liabilities.
 
-## 8. Technical Skills Demonstrated
+## 9. Technical Skills Demonstrated
 
 - SQL programming and query development from scratch.
 - Relational database design and table creation.
@@ -293,7 +323,7 @@ The analysis produced 18 projection results, representing six projection cohorts
 - Cumulative development factors.
 - Data quality checks and reconciliation.
 
-## 9. Actuarial Applications
+## 10. Actuarial Applications
 
 The analyses demonstrate SQL applications relevant to health insurance actuarial and financial analytics, including:
 
@@ -307,14 +337,14 @@ The analyses demonstrate SQL applications relevant to health insurance actuarial
 - Pricing and financial performance analysis.
 - Claims experience monitoring and data validation.
 
-## 10. Tools and Technologies
+## 11. Tools and Technologies
 
 - **SQL:** Query development and healthcare claims analysis.
 - **SQLite:** Relational database management.
 - **DB Browser for SQLite:** Database creation, data import, and query execution.
 - **Python:** Synthetic healthcare data generation.
 
-## 11. Data Disclaimer
+## 12. Data Disclaimer
 
 All member, enrollment, and claims records used in this project are synthetic and were generated for educational and portfolio purposes.
 
@@ -322,7 +352,7 @@ The results are illustrative and should not be interpreted as actual health plan
 
 The project uses simplified assumptions and a limited development period. Actual actuarial work would require appropriate data validation, consideration of claim completion and reporting patterns, evaluation of assumptions, and additional actuarial judgment.
 
-## 12. Project Status
+## 13. Project Status
 
 **Completed.** SQL query development, data generation, data quality validation, claims analytics, actuarial calculations, testing, and project documentation have been completed. The SQL project is ready for portfolio presentation.
 
