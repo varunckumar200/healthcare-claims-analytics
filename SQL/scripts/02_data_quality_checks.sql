@@ -94,7 +94,9 @@ WHERE service_date IS NULL
 -- 9. Identify claims paid before the service date.
 SELECT COUNT(*) AS payments_before_service
 FROM claims
-WHERE paid_date < service_date;
+WHERE paid_date IS NOT NULL
+  AND paid_date <> ''
+  AND date(paid_date) < date(service_date);
 
 
 -- 10. Summarize claim counts and incurred amounts by line of business.
