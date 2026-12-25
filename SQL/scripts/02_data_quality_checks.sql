@@ -59,13 +59,27 @@ WHERE (claim_status = 'Paid'
        AND (paid_amount <> 0 OR paid_date IS NOT NULL AND paid_date <> ''));
 
 
--- 7. Identify members without exactly 12 enrollment records.
+-- 7. Identify members without exactly 12 valid 2025 enrollment months.
 SELECT
-    member_id,
-    COUNT(*) AS enrollment_months
-FROM member_enrollment
-GROUP BY member_id
-HAVING COUNT(*) <> 12;
+    m.member_id,
+    COUNT(e.enrollment_month) AS enrollment_months
+FROM members m
+LEFT JOIN member_enrollment e
+    ON m.member_id = e.member_id
+GROUP BY m.member_id
+HAVING COUNT(e.enrollment_month) <> 12
+    OR SUM(
+        CASE
+            WHEN e.enrollment_month NOT IN (
+                '2025-01', '2025-02', '2025-03',
+                '2025-04', '2025-05', '2025-06',
+                '2025-07', '2025-08', '2025-09',
+                '2025-10', '2025-11', '2025-12'
+            )
+            THEN 1
+            ELSE 0
+        END
+    ) > 0;
 
 
 
