@@ -1,3 +1,4 @@
+
 -- Project: Healthcare Claims Analytics
 -- File: 13_volume_weighted_development_factors.sql
 -- Purpose: Calculate volume-weighted paid claims age-to-age development factors.
@@ -17,6 +18,7 @@ WITH paid_claims AS (
         paid_amount
     FROM claims
     WHERE paid_date IS NOT NULL
+      AND paid_date <> ''
 ),
 
 monthly_development AS (
