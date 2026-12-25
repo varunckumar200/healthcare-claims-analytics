@@ -1,9 +1,18 @@
+
 # Project: Healthcare Claims Analytics
 # Purpose: Generate synthetic healthcare insurance data
 
 import csv
 import random
 from datetime import date, timedelta
+from pathlib import Path
+
+# Define project directories
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data"
+
+# Create data directory if it does not exist
+DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 # Make results reproducible
 random.seed(42)
@@ -54,6 +63,9 @@ for member in members:
             "enrollment_month": month,
             "member_months": 1
         })
+
+print(f"Generated {len(enrollment)} enrollment records.")
+
 # Generate synthetic healthcare claims
 claims = []
 
@@ -105,21 +117,20 @@ print(f"Generated {len(claims)} claims.")
 
 # Export synthetic datasets to CSV files
 
-with open("../data/members.csv", "w", newline="") as file:
+with open(DATA_DIR / "members.csv", "w", newline="") as file:
     writer = csv.DictWriter(file, fieldnames=members[0].keys())
     writer.writeheader()
     writer.writerows(members)
 
-with open("../data/member_enrollment.csv", "w", newline="") as file:
+with open(DATA_DIR / "member_enrollment.csv", "w", newline="") as file:
     writer = csv.DictWriter(file, fieldnames=enrollment[0].keys())
     writer.writeheader()
     writer.writerows(enrollment)
 
-with open("../data/claims.csv", "w", newline="") as file:
+with open(DATA_DIR / "claims.csv", "w", newline="") as file:
     writer = csv.DictWriter(file, fieldnames=claims[0].keys())
     writer.writeheader()
     writer.writerows(claims)
 
 print("All three CSV files successfully exported.")
-print(f"Generated {len(enrollment)} enrollment records.")
-
+print(f"Output directory: {DATA_DIR}")
