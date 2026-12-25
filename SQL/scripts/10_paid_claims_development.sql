@@ -1,3 +1,4 @@
+
 -- Project: Healthcare Claims Analytics
 -- File: 10_paid_claims_development.sql
 -- Purpose: Analyze cumulative paid claims by service month and development month.
@@ -19,6 +20,7 @@ WITH paid_claims AS (
         paid_amount
     FROM claims
     WHERE paid_date IS NOT NULL
+      AND paid_date <> ''
 ),
 
 monthly_development AS (
