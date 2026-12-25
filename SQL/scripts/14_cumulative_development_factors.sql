@@ -1,6 +1,19 @@
+
 -- Project: Healthcare Claims Analytics
 -- File: 14_cumulative_development_factors.sql
 -- Purpose: Calculate cumulative development factors using volume-weighted factors.
+--
+-- Methodology:
+-- Age-to-age factors are taken from Query 13
+-- (volume-weighted development factors).
+-- Factors are hardcoded using four decimal places.
+-- If Query 13 factors change, update the values below.
+-- Cumulative factors are calculated by multiplying
+-- all remaining age-to-age factors through development month 6.
+-- Development month 6 has a CDF of 1.0000 because
+-- it is the end of the selected development horizon.
+--
+-- These factors project through month 6, not to ultimate claims.
 
 WITH development_factors AS (
     SELECT 0 AS development_month, 7.4004 AS age_to_age_factor
