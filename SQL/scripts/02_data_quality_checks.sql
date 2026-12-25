@@ -89,12 +89,13 @@ HAVING COUNT(e.enrollment_month) <> 12
 
 
 
--- 8. Identify claims with service dates outside 2025.
+-- 8. Identify claims with missing, invalid, or out-of-range service dates.
 SELECT COUNT(*) AS invalid_service_dates
 FROM claims
 WHERE service_date IS NULL
-   OR service_date < '2025-01-01'
-   OR service_date > '2025-12-31';
+   OR date(service_date) IS NULL
+   OR date(service_date) < '2025-01-01'
+   OR date(service_date) > '2025-12-31';
 
 
 -- 9. Identify claims paid before the service date.
