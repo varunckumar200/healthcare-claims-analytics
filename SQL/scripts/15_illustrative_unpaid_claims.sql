@@ -1,3 +1,4 @@
+
 -- Project: Healthcare Claims Analytics
 -- File: 15_illustrative_unpaid_claims.sql
 -- Purpose: Estimate illustrative unpaid claims development through month 6.
@@ -6,6 +7,10 @@
 -- Training cohorts: January-June 2025
 -- Projection cohorts: July-December 2025
 -- Development factors are volume-weighted and calculated across all LOBs.
+--
+-- Important:
+-- This estimates additional paid development through month 6,
+-- not ultimate claims or a complete IBNR reserve.
 
 WITH RECURSIVE
 
@@ -54,6 +59,7 @@ training_monthly_paid AS (
     FROM claims c
     CROSS JOIN params p
     WHERE c.paid_date IS NOT NULL
+      AND c.paid_date <> ''
       AND date(c.paid_date) <= p.valuation_date
       AND c.service_date >= '2025-01-01'
       AND c.service_date < '2025-07-01'
@@ -150,6 +156,7 @@ target_cohorts AS (
         SUM(
             CASE
                 WHEN c.paid_date IS NOT NULL
+                 AND c.paid_date <> ''
                  AND date(c.paid_date) <= p.valuation_date
                 THEN c.paid_amount
                 ELSE 0
