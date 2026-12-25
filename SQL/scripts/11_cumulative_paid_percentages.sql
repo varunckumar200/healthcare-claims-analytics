@@ -1,3 +1,4 @@
+
 -- Project: Healthcare Claims Analytics
 -- File: 11_cumulative_paid_percentages.sql
 -- Purpose: Calculate cumulative paid percentages by development age.
@@ -17,6 +18,7 @@ WITH paid_claims AS (
         paid_amount
     FROM claims
     WHERE paid_date IS NOT NULL
+      AND paid_date <> ''
 ),
 
 monthly_development AS (
