@@ -1,0 +1,2001 @@
+member_id,line_of_business,state
+1001,Commercial,FL
+1002,Medicaid,NY
+1003,Medicaid,GA
+1004,Medicaid,FL
+1005,Commercial,FL
+1006,Commercial,AZ
+1007,Medicaid,NV
+1008,Medicaid,GA
+1009,Medicaid,NV
+1010,Commercial,GA
+1011,Commercial,AZ
+1012,Medicaid,OH
+1013,Commercial,NY
+1014,Medicaid,TX
+1015,Commercial,AZ
+1016,Medicare Advantage,NY
+1017,Medicaid,GA
+1018,Medicare Advantage,FL
+1019,Medicaid,AZ
+1020,Medicaid,CA
+1021,Medicare Advantage,NY
+1022,Medicaid,OH
+1023,Commercial,FL
+1024,Medicare Advantage,FL
+1025,Commercial,NY
+1026,Commercial,CA
+1027,Commercial,GA
+1028,Commercial,FL
+1029,Medicaid,GA
+1030,Medicare Advantage,FL
+1031,Medicaid,FL
+1032,Medicare Advantage,NY
+1033,Medicare Advantage,CA
+1034,Medicaid,CA
+1035,Medicare Advantage,GA
+1036,Commercial,NY
+1037,Commercial,FL
+1038,Commercial,TX
+1039,Commercial,GA
+1040,Medicaid,OH
+1041,Medicare Advantage,NY
+1042,Commercial,GA
+1043,Commercial,CA
+1044,Medicaid,GA
+1045,Medicaid,CA
+1046,Medicare Advantage,NY
+1047,Medicaid,GA
+1048,Commercial,CA
+1049,Medicaid,OH
+1050,Medicare Advantage,OH
+1051,Medicaid,NY
+1052,Medicaid,GA
+1053,Commercial,NY
+1054,Commercial,AZ
+1055,Commercial,AZ
+1056,Medicare Advantage,GA
+1057,Medicaid,OH
+1058,Medicaid,NV
+1059,Medicaid,TX
+1060,Commercial,TX
+1061,Commercial,AZ
+1062,Commercial,FL
+1063,Medicare Advantage,AZ
+1064,Commercial,OH
+1065,Commercial,NY
+1066,Commercial,NV
+1067,Commercial,FL
+1068,Commercial,NY
+1069,Commercial,CA
+1070,Medicaid,NY
+1071,Medicare Advantage,TX
+1072,Medicare Advantage,NV
+1073,Commercial,NY
+1074,Commercial,TX
+1075,Commercial,FL
+1076,Commercial,NY
+1077,Commercial,GA
+1078,Medicaid,CA
+1079,Medicaid,NV
+1080,Commercial,CA
+1081,Medicare Advantage,NV
+1082,Medicaid,CA
+1083,Medicare Advantage,GA
+1084,Medicaid,GA
+1085,Commercial,FL
+1086,Medicaid,OH
+1087,Medicaid,TX
+1088,Medicaid,OH
+1089,Commercial,TX
+1090,Medicare Advantage,AZ
+1091,Medicaid,GA
+1092,Commercial,NY
+1093,Medicare Advantage,CA
+1094,Medicare Advantage,OH
+1095,Medicaid,GA
+1096,Medicaid,FL
+1097,Medicare Advantage,NV
+1098,Commercial,GA
+1099,Commercial,GA
+1100,Medicaid,FL
+1101,Commercial,NV
+1102,Medicaid,FL
+1103,Medicaid,CA
+1104,Medicaid,GA
+1105,Medicare Advantage,OH
+1106,Medicaid,TX
+1107,Commercial,OH
+1108,Medicaid,OH
+1109,Medicare Advantage,GA
+1110,Medicaid,FL
+1111,Commercial,AZ
+1112,Medicare Advantage,AZ
+1113,Medicare Advantage,OH
+1114,Commercial,NV
+1115,Commercial,FL
+1116,Medicaid,AZ
+1117,Commercial,CA
+1118,Medicaid,GA
+1119,Medicaid,GA
+1120,Commercial,OH
+1121,Medicaid,AZ
+1122,Medicaid,NY
+1123,Medicare Advantage,GA
+1124,Medicaid,OH
+1125,Commercial,FL
+1126,Medicaid,NV
+1127,Medicaid,GA
+1128,Medicaid,AZ
+1129,Medicare Advantage,OH
+1130,Medicaid,AZ
+1131,Medicaid,TX
+1132,Medicare Advantage,NV
+1133,Medicare Advantage,NY
+1134,Medicare Advantage,NY
+1135,Medicare Advantage,OH
+1136,Medicaid,GA
+1137,Medicare Advantage,GA
+1138,Medicaid,NV
+1139,Commercial,CA
+1140,Medicaid,NV
+1141,Commercial,OH
+1142,Commercial,TX
+1143,Medicaid,FL
+1144,Medicaid,FL
+1145,Commercial,FL
+1146,Commercial,GA
+1147,Medicare Advantage,FL
+1148,Commercial,GA
+1149,Commercial,NV
+1150,Commercial,FL
+1151,Medicare Advantage,CA
+1152,Medicare Advantage,GA
+1153,Commercial,CA
+1154,Medicaid,NY
+1155,Medicare Advantage,TX
+1156,Commercial,NY
+1157,Medicare Advantage,CA
+1158,Medicaid,NV
+1159,Medicare Advantage,FL
+1160,Medicaid,GA
+1161,Commercial,NY
+1162,Medicaid,CA
+1163,Medicaid,GA
+1164,Medicare Advantage,NY
+1165,Medicaid,OH
+1166,Commercial,NY
+1167,Commercial,NV
+1168,Commercial,NY
+1169,Commercial,FL
+1170,Medicaid,NY
+1171,Medicaid,FL
+1172,Commercial,TX
+1173,Medicare Advantage,NY
+1174,Commercial,GA
+1175,Commercial,CA
+1176,Medicaid,NY
+1177,Commercial,OH
+1178,Medicare Advantage,NV
+1179,Medicaid,AZ
+1180,Medicare Advantage,NV
+1181,Medicaid,CA
+1182,Medicaid,NY
+1183,Medicaid,OH
+1184,Commercial,AZ
+1185,Commercial,NV
+1186,Medicaid,FL
+1187,Commercial,TX
+1188,Commercial,NV
+1189,Medicare Advantage,TX
+1190,Medicare Advantage,TX
+1191,Medicaid,NY
+1192,Medicare Advantage,NV
+1193,Medicare Advantage,GA
+1194,Commercial,GA
+1195,Commercial,FL
+1196,Medicare Advantage,AZ
+1197,Commercial,TX
+1198,Medicaid,TX
+1199,Medicaid,AZ
+1200,Medicaid,TX
+1201,Commercial,CA
+1202,Medicare Advantage,GA
+1203,Medicare Advantage,TX
+1204,Commercial,FL
+1205,Medicare Advantage,NV
+1206,Medicare Advantage,GA
+1207,Medicaid,OH
+1208,Medicare Advantage,NY
+1209,Medicaid,GA
+1210,Medicaid,GA
+1211,Medicare Advantage,CA
+1212,Medicare Advantage,FL
+1213,Medicare Advantage,CA
+1214,Commercial,AZ
+1215,Commercial,CA
+1216,Medicaid,FL
+1217,Medicare Advantage,TX
+1218,Commercial,NY
+1219,Medicaid,FL
+1220,Commercial,AZ
+1221,Medicare Advantage,CA
+1222,Medicare Advantage,FL
+1223,Medicare Advantage,GA
+1224,Medicare Advantage,NV
+1225,Commercial,AZ
+1226,Medicaid,GA
+1227,Medicare Advantage,AZ
+1228,Medicaid,CA
+1229,Commercial,CA
+1230,Commercial,FL
+1231,Commercial,NY
+1232,Commercial,NY
+1233,Commercial,AZ
+1234,Medicare Advantage,AZ
+1235,Commercial,NY
+1236,Commercial,TX
+1237,Medicaid,AZ
+1238,Commercial,AZ
+1239,Commercial,TX
+1240,Commercial,NY
+1241,Medicare Advantage,NV
+1242,Medicare Advantage,NY
+1243,Medicaid,AZ
+1244,Commercial,CA
+1245,Medicare Advantage,OH
+1246,Medicare Advantage,GA
+1247,Commercial,OH
+1248,Commercial,TX
+1249,Commercial,FL
+1250,Medicare Advantage,CA
+1251,Medicaid,GA
+1252,Commercial,NY
+1253,Medicaid,GA
+1254,Medicaid,NV
+1255,Medicaid,GA
+1256,Medicare Advantage,FL
+1257,Medicare Advantage,AZ
+1258,Commercial,GA
+1259,Commercial,AZ
+1260,Medicare Advantage,AZ
+1261,Medicaid,TX
+1262,Commercial,NV
+1263,Medicaid,AZ
+1264,Medicaid,TX
+1265,Commercial,OH
+1266,Medicaid,GA
+1267,Medicaid,OH
+1268,Medicaid,OH
+1269,Commercial,CA
+1270,Medicare Advantage,AZ
+1271,Commercial,OH
+1272,Medicaid,OH
+1273,Medicare Advantage,NY
+1274,Medicaid,NY
+1275,Commercial,OH
+1276,Commercial,GA
+1277,Medicare Advantage,OH
+1278,Medicaid,NY
+1279,Medicaid,NY
+1280,Medicare Advantage,CA
+1281,Commercial,FL
+1282,Medicaid,TX
+1283,Medicaid,AZ
+1284,Commercial,TX
+1285,Commercial,GA
+1286,Medicaid,AZ
+1287,Medicare Advantage,CA
+1288,Commercial,OH
+1289,Medicare Advantage,NV
+1290,Medicaid,AZ
+1291,Medicare Advantage,NV
+1292,Commercial,AZ
+1293,Medicare Advantage,NV
+1294,Medicare Advantage,NY
+1295,Medicare Advantage,AZ
+1296,Commercial,GA
+1297,Medicare Advantage,GA
+1298,Medicare Advantage,AZ
+1299,Medicare Advantage,NV
+1300,Medicare Advantage,CA
+1301,Commercial,AZ
+1302,Commercial,TX
+1303,Medicare Advantage,TX
+1304,Commercial,NV
+1305,Medicare Advantage,NV
+1306,Medicaid,AZ
+1307,Medicaid,OH
+1308,Medicaid,NV
+1309,Medicare Advantage,AZ
+1310,Medicare Advantage,GA
+1311,Medicare Advantage,CA
+1312,Medicare Advantage,AZ
+1313,Medicare Advantage,AZ
+1314,Medicare Advantage,FL
+1315,Medicare Advantage,NV
+1316,Commercial,NV
+1317,Medicare Advantage,GA
+1318,Commercial,FL
+1319,Commercial,NV
+1320,Medicaid,GA
+1321,Medicaid,NV
+1322,Commercial,TX
+1323,Medicaid,TX
+1324,Medicare Advantage,FL
+1325,Commercial,GA
+1326,Medicare Advantage,NY
+1327,Medicare Advantage,TX
+1328,Commercial,FL
+1329,Medicaid,NY
+1330,Medicaid,NV
+1331,Medicare Advantage,AZ
+1332,Medicare Advantage,GA
+1333,Medicaid,GA
+1334,Medicaid,NY
+1335,Commercial,FL
+1336,Commercial,NV
+1337,Medicare Advantage,AZ
+1338,Commercial,CA
+1339,Medicaid,CA
+1340,Medicaid,AZ
+1341,Medicare Advantage,FL
+1342,Medicare Advantage,CA
+1343,Commercial,OH
+1344,Commercial,TX
+1345,Medicare Advantage,TX
+1346,Commercial,NY
+1347,Commercial,OH
+1348,Medicare Advantage,AZ
+1349,Commercial,NY
+1350,Medicare Advantage,GA
+1351,Medicaid,NY
+1352,Medicare Advantage,GA
+1353,Medicare Advantage,AZ
+1354,Medicare Advantage,NV
+1355,Medicare Advantage,CA
+1356,Medicaid,OH
+1357,Medicaid,CA
+1358,Medicare Advantage,CA
+1359,Medicare Advantage,NY
+1360,Commercial,NV
+1361,Commercial,GA
+1362,Medicaid,GA
+1363,Commercial,AZ
+1364,Medicare Advantage,GA
+1365,Commercial,OH
+1366,Commercial,OH
+1367,Medicare Advantage,NV
+1368,Medicaid,NY
+1369,Medicaid,AZ
+1370,Commercial,GA
+1371,Medicare Advantage,CA
+1372,Medicare Advantage,CA
+1373,Medicare Advantage,CA
+1374,Medicare Advantage,OH
+1375,Medicare Advantage,NY
+1376,Medicare Advantage,GA
+1377,Medicaid,GA
+1378,Medicare Advantage,FL
+1379,Commercial,TX
+1380,Medicaid,GA
+1381,Commercial,OH
+1382,Medicare Advantage,NY
+1383,Medicaid,GA
+1384,Medicare Advantage,GA
+1385,Medicare Advantage,TX
+1386,Medicare Advantage,NV
+1387,Commercial,TX
+1388,Medicare Advantage,NV
+1389,Medicaid,NY
+1390,Commercial,TX
+1391,Commercial,OH
+1392,Medicaid,NV
+1393,Commercial,NY
+1394,Medicare Advantage,OH
+1395,Medicare Advantage,CA
+1396,Medicaid,NV
+1397,Medicare Advantage,OH
+1398,Medicaid,FL
+1399,Medicare Advantage,OH
+1400,Medicaid,NV
+1401,Medicaid,TX
+1402,Commercial,NY
+1403,Medicaid,GA
+1404,Medicaid,AZ
+1405,Commercial,GA
+1406,Commercial,AZ
+1407,Medicare Advantage,OH
+1408,Medicare Advantage,AZ
+1409,Medicare Advantage,NV
+1410,Commercial,FL
+1411,Medicaid,GA
+1412,Medicare Advantage,FL
+1413,Medicaid,GA
+1414,Medicaid,FL
+1415,Medicaid,NV
+1416,Medicare Advantage,OH
+1417,Commercial,OH
+1418,Medicare Advantage,NV
+1419,Medicaid,NY
+1420,Commercial,NY
+1421,Commercial,OH
+1422,Medicaid,GA
+1423,Medicare Advantage,GA
+1424,Medicare Advantage,FL
+1425,Commercial,GA
+1426,Commercial,TX
+1427,Medicare Advantage,TX
+1428,Medicaid,NV
+1429,Medicaid,NY
+1430,Commercial,NY
+1431,Medicare Advantage,FL
+1432,Medicare Advantage,NY
+1433,Commercial,AZ
+1434,Medicare Advantage,OH
+1435,Medicare Advantage,FL
+1436,Commercial,NV
+1437,Medicare Advantage,CA
+1438,Commercial,NY
+1439,Medicaid,FL
+1440,Medicaid,NV
+1441,Commercial,NY
+1442,Commercial,NV
+1443,Medicaid,OH
+1444,Commercial,OH
+1445,Medicare Advantage,TX
+1446,Commercial,AZ
+1447,Commercial,OH
+1448,Medicaid,OH
+1449,Medicare Advantage,AZ
+1450,Medicare Advantage,CA
+1451,Commercial,FL
+1452,Medicaid,CA
+1453,Medicare Advantage,OH
+1454,Medicare Advantage,AZ
+1455,Commercial,NV
+1456,Medicare Advantage,FL
+1457,Medicare Advantage,NY
+1458,Medicare Advantage,FL
+1459,Medicare Advantage,NV
+1460,Commercial,OH
+1461,Medicare Advantage,NV
+1462,Medicaid,CA
+1463,Commercial,OH
+1464,Commercial,OH
+1465,Medicaid,GA
+1466,Medicare Advantage,TX
+1467,Medicare Advantage,OH
+1468,Commercial,OH
+1469,Medicaid,NV
+1470,Commercial,GA
+1471,Commercial,TX
+1472,Medicare Advantage,NV
+1473,Commercial,AZ
+1474,Medicaid,GA
+1475,Medicaid,OH
+1476,Medicaid,TX
+1477,Medicare Advantage,NY
+1478,Commercial,NY
+1479,Medicare Advantage,OH
+1480,Medicare Advantage,GA
+1481,Medicare Advantage,TX
+1482,Medicare Advantage,GA
+1483,Commercial,TX
+1484,Medicaid,NY
+1485,Medicare Advantage,CA
+1486,Commercial,NY
+1487,Medicaid,NY
+1488,Commercial,NY
+1489,Commercial,OH
+1490,Medicaid,OH
+1491,Commercial,OH
+1492,Medicare Advantage,CA
+1493,Commercial,AZ
+1494,Medicare Advantage,CA
+1495,Medicaid,GA
+1496,Commercial,AZ
+1497,Medicaid,AZ
+1498,Medicaid,CA
+1499,Commercial,OH
+1500,Commercial,AZ
+1501,Medicare Advantage,TX
+1502,Medicare Advantage,NV
+1503,Medicaid,CA
+1504,Medicaid,OH
+1505,Medicaid,OH
+1506,Medicaid,TX
+1507,Medicare Advantage,TX
+1508,Medicaid,OH
+1509,Medicare Advantage,CA
+1510,Commercial,AZ
+1511,Commercial,FL
+1512,Medicare Advantage,AZ
+1513,Medicare Advantage,OH
+1514,Commercial,NV
+1515,Commercial,FL
+1516,Medicaid,NY
+1517,Medicaid,FL
+1518,Medicare Advantage,FL
+1519,Commercial,FL
+1520,Medicare Advantage,TX
+1521,Commercial,NY
+1522,Medicaid,NV
+1523,Medicare Advantage,NV
+1524,Medicare Advantage,CA
+1525,Medicare Advantage,AZ
+1526,Medicaid,GA
+1527,Commercial,AZ
+1528,Commercial,TX
+1529,Medicaid,TX
+1530,Medicaid,AZ
+1531,Commercial,GA
+1532,Medicare Advantage,TX
+1533,Medicaid,OH
+1534,Commercial,NY
+1535,Medicare Advantage,NY
+1536,Commercial,NV
+1537,Medicare Advantage,NY
+1538,Commercial,TX
+1539,Medicaid,OH
+1540,Medicare Advantage,NY
+1541,Commercial,AZ
+1542,Commercial,NY
+1543,Medicare Advantage,NY
+1544,Medicaid,AZ
+1545,Medicare Advantage,FL
+1546,Medicaid,AZ
+1547,Commercial,CA
+1548,Commercial,NY
+1549,Commercial,NY
+1550,Medicaid,AZ
+1551,Medicare Advantage,NV
+1552,Commercial,NV
+1553,Commercial,OH
+1554,Medicare Advantage,GA
+1555,Commercial,CA
+1556,Medicaid,GA
+1557,Commercial,NY
+1558,Commercial,TX
+1559,Commercial,FL
+1560,Commercial,NV
+1561,Medicare Advantage,OH
+1562,Medicaid,CA
+1563,Commercial,TX
+1564,Medicaid,NY
+1565,Medicare Advantage,AZ
+1566,Medicaid,GA
+1567,Medicaid,CA
+1568,Commercial,NY
+1569,Medicaid,NY
+1570,Medicare Advantage,NY
+1571,Commercial,CA
+1572,Medicaid,OH
+1573,Medicaid,TX
+1574,Medicaid,AZ
+1575,Commercial,CA
+1576,Medicaid,AZ
+1577,Medicaid,NY
+1578,Commercial,FL
+1579,Medicare Advantage,CA
+1580,Commercial,NY
+1581,Commercial,AZ
+1582,Commercial,CA
+1583,Medicaid,GA
+1584,Medicare Advantage,NV
+1585,Commercial,CA
+1586,Commercial,GA
+1587,Commercial,FL
+1588,Commercial,OH
+1589,Commercial,NY
+1590,Commercial,AZ
+1591,Medicaid,TX
+1592,Medicaid,NV
+1593,Medicare Advantage,OH
+1594,Medicaid,FL
+1595,Medicaid,TX
+1596,Medicare Advantage,OH
+1597,Medicare Advantage,AZ
+1598,Commercial,TX
+1599,Medicare Advantage,FL
+1600,Medicare Advantage,AZ
+1601,Medicare Advantage,NV
+1602,Commercial,CA
+1603,Medicaid,OH
+1604,Medicare Advantage,GA
+1605,Medicare Advantage,FL
+1606,Commercial,CA
+1607,Commercial,CA
+1608,Medicaid,AZ
+1609,Medicare Advantage,GA
+1610,Medicaid,OH
+1611,Medicaid,GA
+1612,Commercial,NV
+1613,Medicaid,CA
+1614,Medicaid,TX
+1615,Commercial,GA
+1616,Medicaid,GA
+1617,Commercial,GA
+1618,Medicaid,CA
+1619,Medicaid,NV
+1620,Medicare Advantage,TX
+1621,Medicaid,NY
+1622,Medicaid,FL
+1623,Commercial,NV
+1624,Medicaid,NV
+1625,Medicare Advantage,GA
+1626,Commercial,CA
+1627,Medicaid,TX
+1628,Medicare Advantage,NV
+1629,Medicaid,AZ
+1630,Commercial,FL
+1631,Commercial,FL
+1632,Medicare Advantage,OH
+1633,Medicare Advantage,FL
+1634,Medicare Advantage,GA
+1635,Commercial,NV
+1636,Commercial,NY
+1637,Medicare Advantage,NV
+1638,Medicaid,OH
+1639,Medicare Advantage,AZ
+1640,Commercial,FL
+1641,Medicare Advantage,OH
+1642,Medicaid,FL
+1643,Medicare Advantage,TX
+1644,Medicaid,TX
+1645,Medicare Advantage,CA
+1646,Medicare Advantage,NY
+1647,Medicare Advantage,AZ
+1648,Medicaid,FL
+1649,Commercial,GA
+1650,Medicare Advantage,OH
+1651,Medicaid,AZ
+1652,Medicare Advantage,OH
+1653,Medicare Advantage,AZ
+1654,Commercial,FL
+1655,Medicare Advantage,AZ
+1656,Medicare Advantage,NY
+1657,Medicare Advantage,TX
+1658,Commercial,OH
+1659,Medicaid,FL
+1660,Medicaid,FL
+1661,Medicare Advantage,FL
+1662,Commercial,CA
+1663,Medicaid,NV
+1664,Commercial,CA
+1665,Commercial,FL
+1666,Medicare Advantage,CA
+1667,Commercial,AZ
+1668,Commercial,NV
+1669,Medicare Advantage,NY
+1670,Medicare Advantage,FL
+1671,Commercial,GA
+1672,Medicaid,OH
+1673,Medicaid,FL
+1674,Medicare Advantage,CA
+1675,Medicaid,NY
+1676,Commercial,GA
+1677,Medicare Advantage,NV
+1678,Commercial,NY
+1679,Medicaid,TX
+1680,Medicare Advantage,NY
+1681,Medicare Advantage,CA
+1682,Medicaid,TX
+1683,Medicaid,AZ
+1684,Medicaid,TX
+1685,Commercial,NV
+1686,Medicaid,GA
+1687,Medicare Advantage,AZ
+1688,Medicare Advantage,CA
+1689,Medicaid,CA
+1690,Medicare Advantage,CA
+1691,Commercial,FL
+1692,Medicaid,TX
+1693,Medicaid,NV
+1694,Commercial,FL
+1695,Medicare Advantage,OH
+1696,Commercial,AZ
+1697,Medicare Advantage,OH
+1698,Medicare Advantage,NY
+1699,Medicaid,FL
+1700,Medicare Advantage,AZ
+1701,Medicaid,NY
+1702,Commercial,OH
+1703,Commercial,NY
+1704,Medicaid,GA
+1705,Medicare Advantage,NV
+1706,Medicaid,GA
+1707,Medicare Advantage,GA
+1708,Medicaid,NY
+1709,Medicare Advantage,CA
+1710,Medicaid,NV
+1711,Medicare Advantage,AZ
+1712,Medicaid,TX
+1713,Medicare Advantage,GA
+1714,Commercial,CA
+1715,Medicaid,AZ
+1716,Commercial,NV
+1717,Medicare Advantage,NV
+1718,Medicare Advantage,FL
+1719,Medicare Advantage,AZ
+1720,Commercial,AZ
+1721,Commercial,AZ
+1722,Medicare Advantage,FL
+1723,Medicare Advantage,NV
+1724,Medicare Advantage,TX
+1725,Commercial,OH
+1726,Commercial,CA
+1727,Medicaid,AZ
+1728,Medicaid,GA
+1729,Medicare Advantage,AZ
+1730,Commercial,FL
+1731,Medicare Advantage,NY
+1732,Commercial,CA
+1733,Medicaid,CA
+1734,Medicaid,FL
+1735,Commercial,FL
+1736,Commercial,GA
+1737,Medicare Advantage,CA
+1738,Commercial,TX
+1739,Medicaid,FL
+1740,Medicaid,NY
+1741,Medicaid,TX
+1742,Commercial,TX
+1743,Commercial,FL
+1744,Medicaid,OH
+1745,Medicare Advantage,OH
+1746,Commercial,CA
+1747,Commercial,CA
+1748,Medicaid,OH
+1749,Medicaid,OH
+1750,Medicare Advantage,NY
+1751,Medicare Advantage,NV
+1752,Medicare Advantage,FL
+1753,Medicare Advantage,OH
+1754,Medicare Advantage,NV
+1755,Medicaid,CA
+1756,Medicare Advantage,FL
+1757,Commercial,FL
+1758,Commercial,AZ
+1759,Medicare Advantage,NV
+1760,Medicare Advantage,GA
+1761,Medicare Advantage,OH
+1762,Commercial,TX
+1763,Medicaid,OH
+1764,Medicaid,CA
+1765,Commercial,FL
+1766,Commercial,TX
+1767,Medicaid,GA
+1768,Commercial,OH
+1769,Medicare Advantage,TX
+1770,Medicare Advantage,CA
+1771,Medicare Advantage,AZ
+1772,Medicare Advantage,CA
+1773,Commercial,NV
+1774,Commercial,CA
+1775,Medicaid,CA
+1776,Medicaid,AZ
+1777,Medicare Advantage,NY
+1778,Commercial,TX
+1779,Medicare Advantage,FL
+1780,Commercial,TX
+1781,Medicare Advantage,NY
+1782,Commercial,AZ
+1783,Medicaid,FL
+1784,Medicare Advantage,AZ
+1785,Commercial,CA
+1786,Medicaid,FL
+1787,Commercial,AZ
+1788,Commercial,CA
+1789,Medicaid,CA
+1790,Medicare Advantage,TX
+1791,Medicaid,CA
+1792,Medicare Advantage,GA
+1793,Medicaid,TX
+1794,Medicaid,FL
+1795,Medicare Advantage,FL
+1796,Commercial,NV
+1797,Commercial,CA
+1798,Commercial,TX
+1799,Commercial,AZ
+1800,Medicaid,TX
+1801,Medicaid,TX
+1802,Commercial,OH
+1803,Medicaid,AZ
+1804,Medicare Advantage,GA
+1805,Medicare Advantage,NY
+1806,Commercial,OH
+1807,Medicaid,GA
+1808,Medicare Advantage,OH
+1809,Medicaid,CA
+1810,Commercial,OH
+1811,Medicare Advantage,NY
+1812,Medicare Advantage,AZ
+1813,Medicaid,GA
+1814,Commercial,TX
+1815,Medicare Advantage,NV
+1816,Commercial,OH
+1817,Medicare Advantage,FL
+1818,Commercial,FL
+1819,Medicare Advantage,FL
+1820,Medicaid,NY
+1821,Medicare Advantage,TX
+1822,Medicare Advantage,FL
+1823,Medicaid,OH
+1824,Medicare Advantage,NV
+1825,Medicare Advantage,NV
+1826,Medicare Advantage,CA
+1827,Medicaid,AZ
+1828,Medicaid,CA
+1829,Medicaid,NV
+1830,Medicare Advantage,FL
+1831,Commercial,CA
+1832,Medicaid,TX
+1833,Medicaid,NY
+1834,Medicare Advantage,TX
+1835,Commercial,OH
+1836,Medicare Advantage,NV
+1837,Medicaid,NV
+1838,Medicare Advantage,GA
+1839,Medicaid,AZ
+1840,Medicaid,NY
+1841,Medicaid,NY
+1842,Medicaid,NV
+1843,Medicaid,AZ
+1844,Commercial,OH
+1845,Medicaid,FL
+1846,Medicare Advantage,NV
+1847,Commercial,GA
+1848,Commercial,TX
+1849,Medicare Advantage,AZ
+1850,Medicaid,CA
+1851,Medicaid,AZ
+1852,Medicaid,FL
+1853,Commercial,CA
+1854,Medicaid,NV
+1855,Medicare Advantage,OH
+1856,Medicaid,AZ
+1857,Medicare Advantage,NY
+1858,Commercial,NV
+1859,Medicare Advantage,FL
+1860,Medicare Advantage,GA
+1861,Commercial,FL
+1862,Commercial,CA
+1863,Medicaid,NV
+1864,Medicare Advantage,CA
+1865,Commercial,TX
+1866,Commercial,OH
+1867,Commercial,OH
+1868,Commercial,TX
+1869,Medicaid,FL
+1870,Commercial,OH
+1871,Medicaid,NY
+1872,Medicaid,NV
+1873,Medicaid,NV
+1874,Medicare Advantage,NY
+1875,Commercial,AZ
+1876,Commercial,OH
+1877,Medicare Advantage,NV
+1878,Commercial,GA
+1879,Medicare Advantage,CA
+1880,Medicaid,CA
+1881,Medicare Advantage,FL
+1882,Medicare Advantage,AZ
+1883,Medicare Advantage,OH
+1884,Medicare Advantage,CA
+1885,Medicaid,OH
+1886,Commercial,OH
+1887,Medicare Advantage,NY
+1888,Medicaid,AZ
+1889,Medicaid,AZ
+1890,Commercial,TX
+1891,Commercial,NY
+1892,Medicare Advantage,FL
+1893,Medicaid,CA
+1894,Commercial,NY
+1895,Medicare Advantage,OH
+1896,Commercial,AZ
+1897,Medicaid,OH
+1898,Medicare Advantage,OH
+1899,Medicaid,CA
+1900,Commercial,AZ
+1901,Medicare Advantage,NV
+1902,Medicaid,AZ
+1903,Medicare Advantage,TX
+1904,Medicaid,TX
+1905,Commercial,OH
+1906,Medicaid,TX
+1907,Medicaid,GA
+1908,Commercial,CA
+1909,Medicare Advantage,AZ
+1910,Commercial,NV
+1911,Commercial,TX
+1912,Commercial,OH
+1913,Medicare Advantage,CA
+1914,Medicare Advantage,FL
+1915,Commercial,TX
+1916,Commercial,CA
+1917,Medicare Advantage,CA
+1918,Commercial,NY
+1919,Medicaid,FL
+1920,Medicaid,TX
+1921,Medicare Advantage,AZ
+1922,Commercial,FL
+1923,Medicare Advantage,NY
+1924,Commercial,OH
+1925,Medicaid,NY
+1926,Commercial,OH
+1927,Medicaid,FL
+1928,Medicaid,FL
+1929,Medicare Advantage,TX
+1930,Commercial,OH
+1931,Medicaid,CA
+1932,Commercial,CA
+1933,Commercial,FL
+1934,Commercial,NY
+1935,Medicare Advantage,TX
+1936,Commercial,TX
+1937,Medicare Advantage,GA
+1938,Medicaid,GA
+1939,Medicaid,GA
+1940,Medicare Advantage,NV
+1941,Medicare Advantage,CA
+1942,Medicare Advantage,TX
+1943,Commercial,FL
+1944,Medicaid,NY
+1945,Medicare Advantage,OH
+1946,Commercial,AZ
+1947,Medicare Advantage,FL
+1948,Medicaid,CA
+1949,Commercial,FL
+1950,Medicare Advantage,OH
+1951,Commercial,CA
+1952,Medicaid,TX
+1953,Medicaid,AZ
+1954,Commercial,NV
+1955,Medicaid,TX
+1956,Medicare Advantage,TX
+1957,Medicaid,CA
+1958,Commercial,GA
+1959,Medicare Advantage,NY
+1960,Medicaid,NY
+1961,Medicaid,NY
+1962,Medicaid,NY
+1963,Commercial,FL
+1964,Commercial,TX
+1965,Commercial,TX
+1966,Medicaid,CA
+1967,Commercial,NV
+1968,Medicaid,FL
+1969,Medicaid,NY
+1970,Commercial,GA
+1971,Commercial,AZ
+1972,Commercial,NV
+1973,Medicare Advantage,NY
+1974,Commercial,NY
+1975,Medicare Advantage,GA
+1976,Commercial,AZ
+1977,Medicare Advantage,OH
+1978,Medicaid,NV
+1979,Medicaid,OH
+1980,Medicare Advantage,OH
+1981,Medicare Advantage,GA
+1982,Medicare Advantage,TX
+1983,Medicare Advantage,CA
+1984,Commercial,CA
+1985,Medicare Advantage,TX
+1986,Medicare Advantage,FL
+1987,Medicare Advantage,GA
+1988,Medicare Advantage,FL
+1989,Medicare Advantage,OH
+1990,Medicaid,TX
+1991,Medicaid,NV
+1992,Medicare Advantage,AZ
+1993,Commercial,AZ
+1994,Medicaid,TX
+1995,Medicare Advantage,CA
+1996,Medicaid,TX
+1997,Medicare Advantage,OH
+1998,Medicare Advantage,NY
+1999,Medicare Advantage,NV
+2000,Medicaid,AZ
+2001,Commercial,OH
+2002,Medicaid,GA
+2003,Commercial,CA
+2004,Medicaid,NV
+2005,Medicare Advantage,OH
+2006,Commercial,OH
+2007,Medicare Advantage,NV
+2008,Medicaid,AZ
+2009,Medicaid,NY
+2010,Commercial,CA
+2011,Medicare Advantage,CA
+2012,Medicaid,AZ
+2013,Medicaid,GA
+2014,Medicare Advantage,NY
+2015,Medicaid,AZ
+2016,Commercial,OH
+2017,Commercial,NY
+2018,Commercial,FL
+2019,Medicaid,FL
+2020,Medicare Advantage,CA
+2021,Medicare Advantage,CA
+2022,Medicaid,GA
+2023,Commercial,AZ
+2024,Commercial,NV
+2025,Medicaid,NV
+2026,Medicaid,CA
+2027,Medicare Advantage,OH
+2028,Medicaid,TX
+2029,Medicare Advantage,CA
+2030,Medicaid,AZ
+2031,Commercial,NY
+2032,Commercial,CA
+2033,Commercial,OH
+2034,Commercial,NY
+2035,Medicare Advantage,NV
+2036,Medicare Advantage,CA
+2037,Commercial,FL
+2038,Medicare Advantage,NY
+2039,Commercial,NV
+2040,Commercial,OH
+2041,Medicare Advantage,GA
+2042,Commercial,NV
+2043,Commercial,OH
+2044,Medicaid,AZ
+2045,Medicaid,GA
+2046,Medicaid,FL
+2047,Medicaid,NV
+2048,Medicare Advantage,CA
+2049,Medicare Advantage,TX
+2050,Medicare Advantage,GA
+2051,Medicare Advantage,OH
+2052,Commercial,NV
+2053,Commercial,TX
+2054,Commercial,GA
+2055,Commercial,CA
+2056,Commercial,OH
+2057,Commercial,AZ
+2058,Medicare Advantage,TX
+2059,Medicare Advantage,CA
+2060,Commercial,CA
+2061,Commercial,NY
+2062,Commercial,OH
+2063,Medicaid,GA
+2064,Medicare Advantage,NY
+2065,Medicaid,NY
+2066,Medicare Advantage,GA
+2067,Commercial,OH
+2068,Medicare Advantage,OH
+2069,Medicare Advantage,NY
+2070,Medicare Advantage,FL
+2071,Commercial,AZ
+2072,Medicare Advantage,CA
+2073,Medicaid,NY
+2074,Medicaid,NY
+2075,Commercial,FL
+2076,Medicare Advantage,OH
+2077,Commercial,NY
+2078,Commercial,OH
+2079,Medicaid,GA
+2080,Commercial,NY
+2081,Commercial,NY
+2082,Medicaid,FL
+2083,Commercial,GA
+2084,Medicaid,NV
+2085,Commercial,GA
+2086,Commercial,GA
+2087,Medicaid,FL
+2088,Medicare Advantage,CA
+2089,Commercial,OH
+2090,Medicaid,TX
+2091,Medicaid,TX
+2092,Medicare Advantage,OH
+2093,Medicare Advantage,GA
+2094,Medicare Advantage,CA
+2095,Medicare Advantage,NV
+2096,Medicaid,GA
+2097,Commercial,NV
+2098,Medicaid,AZ
+2099,Medicaid,NV
+2100,Medicare Advantage,OH
+2101,Medicaid,NY
+2102,Medicaid,NV
+2103,Medicare Advantage,FL
+2104,Medicare Advantage,NY
+2105,Medicare Advantage,OH
+2106,Medicaid,OH
+2107,Medicare Advantage,GA
+2108,Medicaid,CA
+2109,Medicaid,OH
+2110,Commercial,NY
+2111,Commercial,TX
+2112,Medicaid,CA
+2113,Medicare Advantage,GA
+2114,Medicaid,AZ
+2115,Medicare Advantage,CA
+2116,Medicaid,AZ
+2117,Commercial,FL
+2118,Medicaid,TX
+2119,Medicare Advantage,CA
+2120,Medicaid,NV
+2121,Medicare Advantage,AZ
+2122,Medicaid,OH
+2123,Medicare Advantage,CA
+2124,Medicare Advantage,NV
+2125,Medicare Advantage,CA
+2126,Commercial,GA
+2127,Medicaid,FL
+2128,Medicare Advantage,NY
+2129,Medicaid,AZ
+2130,Commercial,NY
+2131,Commercial,FL
+2132,Commercial,NY
+2133,Medicare Advantage,GA
+2134,Medicaid,TX
+2135,Medicare Advantage,TX
+2136,Medicare Advantage,CA
+2137,Medicare Advantage,OH
+2138,Commercial,GA
+2139,Medicaid,FL
+2140,Commercial,OH
+2141,Commercial,CA
+2142,Medicaid,FL
+2143,Medicaid,GA
+2144,Commercial,TX
+2145,Medicaid,CA
+2146,Commercial,OH
+2147,Medicaid,GA
+2148,Commercial,OH
+2149,Medicaid,OH
+2150,Medicaid,OH
+2151,Medicaid,AZ
+2152,Medicare Advantage,NV
+2153,Commercial,OH
+2154,Commercial,NY
+2155,Commercial,NV
+2156,Medicare Advantage,NY
+2157,Medicaid,GA
+2158,Commercial,FL
+2159,Medicaid,AZ
+2160,Medicare Advantage,FL
+2161,Commercial,NV
+2162,Medicaid,OH
+2163,Medicaid,NY
+2164,Medicare Advantage,TX
+2165,Medicaid,AZ
+2166,Medicare Advantage,AZ
+2167,Medicare Advantage,AZ
+2168,Medicare Advantage,FL
+2169,Commercial,TX
+2170,Commercial,CA
+2171,Medicaid,TX
+2172,Commercial,AZ
+2173,Commercial,TX
+2174,Commercial,GA
+2175,Medicaid,NV
+2176,Medicare Advantage,OH
+2177,Commercial,AZ
+2178,Commercial,AZ
+2179,Medicaid,GA
+2180,Medicare Advantage,CA
+2181,Medicaid,NY
+2182,Medicaid,FL
+2183,Medicaid,AZ
+2184,Commercial,NV
+2185,Medicaid,GA
+2186,Medicaid,FL
+2187,Commercial,NV
+2188,Medicare Advantage,NV
+2189,Medicaid,NV
+2190,Medicare Advantage,OH
+2191,Medicaid,GA
+2192,Medicaid,TX
+2193,Commercial,NY
+2194,Medicaid,CA
+2195,Commercial,CA
+2196,Medicaid,NY
+2197,Medicaid,GA
+2198,Medicare Advantage,NY
+2199,Medicare Advantage,NV
+2200,Commercial,TX
+2201,Commercial,AZ
+2202,Commercial,OH
+2203,Medicaid,CA
+2204,Commercial,AZ
+2205,Commercial,CA
+2206,Commercial,AZ
+2207,Medicare Advantage,TX
+2208,Medicare Advantage,AZ
+2209,Medicaid,OH
+2210,Medicaid,GA
+2211,Medicare Advantage,TX
+2212,Medicare Advantage,NV
+2213,Commercial,AZ
+2214,Medicare Advantage,TX
+2215,Medicare Advantage,GA
+2216,Medicare Advantage,GA
+2217,Medicare Advantage,FL
+2218,Medicare Advantage,CA
+2219,Medicaid,GA
+2220,Medicaid,NY
+2221,Medicare Advantage,NV
+2222,Medicaid,GA
+2223,Commercial,GA
+2224,Medicare Advantage,GA
+2225,Medicare Advantage,NY
+2226,Medicaid,GA
+2227,Medicaid,FL
+2228,Commercial,OH
+2229,Medicaid,GA
+2230,Medicare Advantage,GA
+2231,Commercial,CA
+2232,Medicare Advantage,AZ
+2233,Medicare Advantage,CA
+2234,Medicare Advantage,NY
+2235,Medicare Advantage,OH
+2236,Medicare Advantage,FL
+2237,Commercial,OH
+2238,Medicare Advantage,GA
+2239,Medicare Advantage,CA
+2240,Medicare Advantage,NV
+2241,Commercial,GA
+2242,Commercial,TX
+2243,Medicaid,NY
+2244,Commercial,AZ
+2245,Medicare Advantage,TX
+2246,Medicaid,CA
+2247,Medicaid,AZ
+2248,Commercial,GA
+2249,Medicare Advantage,CA
+2250,Medicare Advantage,OH
+2251,Commercial,OH
+2252,Medicare Advantage,TX
+2253,Commercial,CA
+2254,Medicaid,TX
+2255,Commercial,OH
+2256,Medicaid,NV
+2257,Commercial,NV
+2258,Medicaid,NV
+2259,Medicaid,AZ
+2260,Medicaid,GA
+2261,Medicaid,TX
+2262,Medicaid,GA
+2263,Commercial,OH
+2264,Medicare Advantage,NV
+2265,Commercial,OH
+2266,Commercial,OH
+2267,Medicaid,NV
+2268,Commercial,AZ
+2269,Medicaid,NV
+2270,Commercial,NY
+2271,Commercial,NY
+2272,Medicaid,AZ
+2273,Medicaid,FL
+2274,Medicaid,TX
+2275,Medicaid,GA
+2276,Commercial,NY
+2277,Medicare Advantage,NY
+2278,Medicare Advantage,FL
+2279,Medicare Advantage,AZ
+2280,Medicare Advantage,GA
+2281,Commercial,GA
+2282,Medicare Advantage,FL
+2283,Commercial,NV
+2284,Medicaid,AZ
+2285,Medicare Advantage,AZ
+2286,Commercial,OH
+2287,Medicaid,NV
+2288,Commercial,TX
+2289,Medicaid,OH
+2290,Medicare Advantage,CA
+2291,Commercial,FL
+2292,Commercial,NV
+2293,Medicaid,GA
+2294,Commercial,OH
+2295,Medicare Advantage,NV
+2296,Medicaid,NY
+2297,Commercial,NV
+2298,Medicaid,CA
+2299,Medicaid,GA
+2300,Commercial,TX
+2301,Commercial,AZ
+2302,Medicaid,NY
+2303,Medicaid,GA
+2304,Commercial,AZ
+2305,Commercial,CA
+2306,Medicare Advantage,TX
+2307,Commercial,FL
+2308,Commercial,CA
+2309,Medicaid,FL
+2310,Medicare Advantage,GA
+2311,Medicaid,CA
+2312,Commercial,AZ
+2313,Medicare Advantage,NV
+2314,Commercial,NY
+2315,Medicare Advantage,OH
+2316,Medicaid,CA
+2317,Commercial,AZ
+2318,Medicare Advantage,TX
+2319,Commercial,AZ
+2320,Medicaid,NY
+2321,Medicaid,FL
+2322,Medicaid,NY
+2323,Medicaid,AZ
+2324,Commercial,TX
+2325,Commercial,AZ
+2326,Medicare Advantage,CA
+2327,Medicaid,FL
+2328,Medicaid,NY
+2329,Medicare Advantage,CA
+2330,Medicare Advantage,FL
+2331,Medicaid,FL
+2332,Medicaid,AZ
+2333,Medicare Advantage,AZ
+2334,Medicaid,NV
+2335,Medicaid,CA
+2336,Commercial,FL
+2337,Commercial,CA
+2338,Medicare Advantage,NV
+2339,Medicare Advantage,AZ
+2340,Medicare Advantage,FL
+2341,Commercial,GA
+2342,Commercial,TX
+2343,Commercial,AZ
+2344,Medicaid,TX
+2345,Medicare Advantage,NY
+2346,Medicare Advantage,OH
+2347,Medicaid,FL
+2348,Medicaid,AZ
+2349,Medicare Advantage,AZ
+2350,Medicare Advantage,OH
+2351,Medicaid,CA
+2352,Medicare Advantage,GA
+2353,Commercial,OH
+2354,Commercial,GA
+2355,Medicare Advantage,FL
+2356,Medicaid,NY
+2357,Medicaid,AZ
+2358,Medicare Advantage,AZ
+2359,Medicare Advantage,OH
+2360,Medicare Advantage,AZ
+2361,Commercial,TX
+2362,Medicare Advantage,CA
+2363,Commercial,GA
+2364,Medicare Advantage,CA
+2365,Medicaid,AZ
+2366,Medicare Advantage,NY
+2367,Commercial,OH
+2368,Commercial,GA
+2369,Medicare Advantage,AZ
+2370,Medicare Advantage,AZ
+2371,Medicare Advantage,FL
+2372,Commercial,GA
+2373,Commercial,TX
+2374,Commercial,NV
+2375,Commercial,OH
+2376,Commercial,GA
+2377,Medicare Advantage,NY
+2378,Commercial,FL
+2379,Medicare Advantage,OH
+2380,Medicaid,NY
+2381,Medicaid,NY
+2382,Commercial,TX
+2383,Commercial,AZ
+2384,Medicare Advantage,FL
+2385,Medicare Advantage,OH
+2386,Commercial,AZ
+2387,Commercial,AZ
+2388,Commercial,NV
+2389,Medicare Advantage,FL
+2390,Medicaid,GA
+2391,Commercial,CA
+2392,Medicaid,NV
+2393,Commercial,AZ
+2394,Medicare Advantage,AZ
+2395,Medicaid,NV
+2396,Medicaid,NY
+2397,Medicaid,GA
+2398,Medicare Advantage,CA
+2399,Medicare Advantage,OH
+2400,Commercial,TX
+2401,Medicare Advantage,NV
+2402,Medicare Advantage,FL
+2403,Medicare Advantage,AZ
+2404,Medicaid,FL
+2405,Commercial,TX
+2406,Medicare Advantage,NY
+2407,Medicare Advantage,OH
+2408,Medicaid,OH
+2409,Medicare Advantage,OH
+2410,Medicaid,OH
+2411,Commercial,OH
+2412,Medicare Advantage,FL
+2413,Medicare Advantage,NV
+2414,Commercial,FL
+2415,Medicaid,CA
+2416,Commercial,FL
+2417,Commercial,TX
+2418,Commercial,GA
+2419,Commercial,TX
+2420,Commercial,TX
+2421,Medicare Advantage,AZ
+2422,Medicare Advantage,GA
+2423,Medicare Advantage,TX
+2424,Medicaid,AZ
+2425,Medicare Advantage,NV
+2426,Commercial,GA
+2427,Medicare Advantage,AZ
+2428,Medicare Advantage,NV
+2429,Commercial,GA
+2430,Medicaid,NY
+2431,Commercial,FL
+2432,Commercial,FL
+2433,Commercial,TX
+2434,Medicare Advantage,CA
+2435,Medicaid,OH
+2436,Medicaid,NY
+2437,Commercial,OH
+2438,Commercial,CA
+2439,Commercial,AZ
+2440,Commercial,AZ
+2441,Commercial,FL
+2442,Medicare Advantage,CA
+2443,Medicare Advantage,TX
+2444,Commercial,NY
+2445,Commercial,FL
+2446,Commercial,TX
+2447,Medicare Advantage,FL
+2448,Medicaid,NY
+2449,Medicaid,TX
+2450,Medicare Advantage,TX
+2451,Commercial,AZ
+2452,Medicare Advantage,TX
+2453,Commercial,AZ
+2454,Medicare Advantage,TX
+2455,Medicare Advantage,TX
+2456,Commercial,TX
+2457,Medicare Advantage,NY
+2458,Medicaid,TX
+2459,Medicare Advantage,OH
+2460,Commercial,NV
+2461,Medicare Advantage,NV
+2462,Medicare Advantage,TX
+2463,Medicaid,AZ
+2464,Commercial,OH
+2465,Medicare Advantage,OH
+2466,Medicare Advantage,OH
+2467,Medicare Advantage,TX
+2468,Medicaid,NV
+2469,Medicaid,NY
+2470,Medicaid,NY
+2471,Medicaid,NY
+2472,Medicaid,OH
+2473,Commercial,OH
+2474,Commercial,FL
+2475,Commercial,FL
+2476,Medicare Advantage,CA
+2477,Commercial,NV
+2478,Commercial,OH
+2479,Commercial,GA
+2480,Medicare Advantage,FL
+2481,Commercial,GA
+2482,Medicare Advantage,NV
+2483,Medicare Advantage,NY
+2484,Medicare Advantage,FL
+2485,Medicare Advantage,FL
+2486,Medicaid,GA
+2487,Commercial,CA
+2488,Commercial,AZ
+2489,Medicaid,TX
+2490,Medicaid,GA
+2491,Medicaid,CA
+2492,Commercial,NY
+2493,Commercial,TX
+2494,Medicare Advantage,NY
+2495,Medicare Advantage,NY
+2496,Commercial,FL
+2497,Medicaid,AZ
+2498,Medicaid,NY
+2499,Commercial,TX
+2500,Commercial,TX
+2501,Medicaid,TX
+2502,Commercial,CA
+2503,Medicaid,AZ
+2504,Medicare Advantage,TX
+2505,Commercial,NY
+2506,Commercial,AZ
+2507,Medicare Advantage,OH
+2508,Medicaid,FL
+2509,Medicare Advantage,NY
+2510,Commercial,CA
+2511,Medicare Advantage,OH
+2512,Medicare Advantage,NV
+2513,Commercial,FL
+2514,Commercial,OH
+2515,Commercial,CA
+2516,Medicaid,AZ
+2517,Medicaid,AZ
+2518,Medicaid,OH
+2519,Medicare Advantage,CA
+2520,Medicare Advantage,CA
+2521,Commercial,TX
+2522,Commercial,OH
+2523,Medicare Advantage,NV
+2524,Medicaid,FL
+2525,Commercial,OH
+2526,Medicaid,FL
+2527,Medicaid,OH
+2528,Medicare Advantage,NV
+2529,Medicare Advantage,GA
+2530,Commercial,TX
+2531,Commercial,NY
+2532,Medicaid,NY
+2533,Medicaid,CA
+2534,Medicare Advantage,FL
+2535,Medicare Advantage,TX
+2536,Medicaid,AZ
+2537,Commercial,NY
+2538,Commercial,GA
+2539,Medicare Advantage,FL
+2540,Commercial,FL
+2541,Medicaid,GA
+2542,Medicare Advantage,FL
+2543,Medicaid,GA
+2544,Commercial,OH
+2545,Medicaid,NV
+2546,Commercial,CA
+2547,Medicaid,AZ
+2548,Commercial,TX
+2549,Medicare Advantage,FL
+2550,Medicaid,AZ
+2551,Medicaid,FL
+2552,Medicaid,CA
+2553,Medicare Advantage,NY
+2554,Medicaid,AZ
+2555,Medicaid,TX
+2556,Medicaid,NV
+2557,Commercial,TX
+2558,Medicare Advantage,CA
+2559,Commercial,GA
+2560,Commercial,TX
+2561,Medicare Advantage,OH
+2562,Medicaid,FL
+2563,Medicaid,TX
+2564,Medicaid,AZ
+2565,Medicare Advantage,AZ
+2566,Medicare Advantage,TX
+2567,Medicaid,NY
+2568,Commercial,FL
+2569,Medicaid,NY
+2570,Commercial,NV
+2571,Commercial,NY
+2572,Medicaid,GA
+2573,Commercial,AZ
+2574,Medicare Advantage,NV
+2575,Medicaid,OH
+2576,Medicare Advantage,FL
+2577,Medicaid,OH
+2578,Commercial,FL
+2579,Commercial,NV
+2580,Medicare Advantage,CA
+2581,Medicaid,AZ
+2582,Commercial,AZ
+2583,Medicare Advantage,TX
+2584,Medicare Advantage,FL
+2585,Medicaid,FL
+2586,Medicaid,NY
+2587,Medicaid,NV
+2588,Medicaid,AZ
+2589,Commercial,NY
+2590,Commercial,AZ
+2591,Medicare Advantage,AZ
+2592,Medicaid,TX
+2593,Medicare Advantage,FL
+2594,Medicare Advantage,FL
+2595,Commercial,GA
+2596,Medicaid,CA
+2597,Medicare Advantage,FL
+2598,Medicare Advantage,AZ
+2599,Commercial,GA
+2600,Medicaid,GA
+2601,Medicaid,AZ
+2602,Medicaid,OH
+2603,Commercial,NV
+2604,Medicare Advantage,TX
+2605,Medicaid,NV
+2606,Commercial,TX
+2607,Commercial,NV
+2608,Medicaid,OH
+2609,Medicare Advantage,NY
+2610,Medicaid,CA
+2611,Medicaid,NY
+2612,Commercial,FL
+2613,Medicaid,CA
+2614,Medicare Advantage,NY
+2615,Commercial,FL
+2616,Medicare Advantage,FL
+2617,Medicare Advantage,OH
+2618,Commercial,CA
+2619,Medicaid,OH
+2620,Commercial,TX
+2621,Medicare Advantage,TX
+2622,Medicare Advantage,FL
+2623,Commercial,FL
+2624,Medicaid,NV
+2625,Medicaid,NV
+2626,Medicaid,NV
+2627,Medicare Advantage,CA
+2628,Medicare Advantage,TX
+2629,Medicaid,NV
+2630,Commercial,AZ
+2631,Medicaid,CA
+2632,Medicaid,AZ
+2633,Commercial,CA
+2634,Medicare Advantage,FL
+2635,Commercial,CA
+2636,Medicaid,NV
+2637,Medicaid,GA
+2638,Commercial,NV
+2639,Medicare Advantage,FL
+2640,Medicare Advantage,NY
+2641,Medicare Advantage,CA
+2642,Medicaid,OH
+2643,Medicaid,CA
+2644,Medicaid,NY
+2645,Commercial,NY
+2646,Commercial,GA
+2647,Medicare Advantage,CA
+2648,Commercial,OH
+2649,Medicaid,GA
+2650,Medicaid,NV
+2651,Medicare Advantage,NV
+2652,Medicaid,CA
+2653,Commercial,NV
+2654,Medicare Advantage,NV
+2655,Commercial,AZ
+2656,Commercial,NY
+2657,Medicaid,GA
+2658,Commercial,GA
+2659,Medicare Advantage,OH
+2660,Medicaid,TX
+2661,Commercial,NY
+2662,Medicaid,NV
+2663,Medicaid,AZ
+2664,Commercial,CA
+2665,Medicare Advantage,FL
+2666,Commercial,FL
+2667,Commercial,TX
+2668,Commercial,AZ
+2669,Medicaid,NV
+2670,Medicare Advantage,TX
+2671,Medicaid,NY
+2672,Medicare Advantage,CA
+2673,Medicare Advantage,CA
+2674,Medicare Advantage,OH
+2675,Medicare Advantage,GA
+2676,Medicaid,GA
+2677,Medicaid,FL
+2678,Medicaid,FL
+2679,Medicaid,OH
+2680,Medicare Advantage,CA
+2681,Medicare Advantage,FL
+2682,Commercial,CA
+2683,Medicaid,OH
+2684,Medicare Advantage,OH
+2685,Medicare Advantage,FL
+2686,Medicaid,TX
+2687,Commercial,NY
+2688,Commercial,NV
+2689,Medicaid,CA
+2690,Medicaid,FL
+2691,Commercial,GA
+2692,Medicare Advantage,AZ
+2693,Commercial,NV
+2694,Commercial,NY
+2695,Medicare Advantage,TX
+2696,Medicaid,AZ
+2697,Medicare Advantage,GA
+2698,Medicaid,OH
+2699,Medicaid,TX
+2700,Medicaid,NV
+2701,Medicaid,GA
+2702,Medicaid,GA
+2703,Medicare Advantage,CA
+2704,Commercial,FL
+2705,Commercial,NY
+2706,Medicaid,NV
+2707,Medicaid,GA
+2708,Commercial,OH
+2709,Medicaid,FL
+2710,Medicare Advantage,FL
+2711,Medicaid,OH
+2712,Medicaid,TX
+2713,Commercial,AZ
+2714,Commercial,AZ
+2715,Medicare Advantage,NV
+2716,Medicare Advantage,AZ
+2717,Medicaid,CA
+2718,Medicaid,TX
+2719,Medicare Advantage,NY
+2720,Medicare Advantage,TX
+2721,Medicaid,GA
+2722,Commercial,NY
+2723,Medicare Advantage,AZ
+2724,Commercial,OH
+2725,Medicaid,FL
+2726,Medicare Advantage,AZ
+2727,Medicaid,AZ
+2728,Medicaid,GA
+2729,Commercial,NV
+2730,Medicare Advantage,CA
+2731,Medicare Advantage,OH
+2732,Medicare Advantage,CA
+2733,Medicare Advantage,NY
+2734,Medicaid,NV
+2735,Medicare Advantage,GA
+2736,Medicaid,NY
+2737,Medicaid,OH
+2738,Commercial,CA
+2739,Commercial,GA
+2740,Medicaid,FL
+2741,Medicaid,GA
+2742,Medicare Advantage,NV
+2743,Medicaid,AZ
+2744,Medicare Advantage,TX
+2745,Medicaid,GA
+2746,Commercial,CA
+2747,Commercial,CA
+2748,Commercial,NV
+2749,Commercial,CA
+2750,Commercial,TX
+2751,Commercial,GA
+2752,Medicare Advantage,NY
+2753,Medicaid,OH
+2754,Medicaid,FL
+2755,Medicaid,GA
+2756,Commercial,GA
+2757,Medicaid,OH
+2758,Medicaid,CA
+2759,Commercial,GA
+2760,Medicaid,CA
+2761,Commercial,TX
+2762,Medicare Advantage,NV
+2763,Medicaid,TX
+2764,Commercial,TX
+2765,Medicaid,CA
+2766,Medicaid,CA
+2767,Commercial,AZ
+2768,Commercial,FL
+2769,Medicare Advantage,NY
+2770,Medicare Advantage,TX
+2771,Medicaid,AZ
+2772,Commercial,OH
+2773,Commercial,CA
+2774,Medicaid,CA
+2775,Medicaid,TX
+2776,Medicare Advantage,NY
+2777,Commercial,NY
+2778,Medicaid,TX
+2779,Commercial,NV
+2780,Commercial,AZ
+2781,Commercial,NV
+2782,Medicaid,CA
+2783,Commercial,GA
+2784,Commercial,FL
+2785,Medicare Advantage,TX
+2786,Medicare Advantage,FL
+2787,Medicaid,CA
+2788,Medicare Advantage,TX
+2789,Commercial,FL
+2790,Commercial,CA
+2791,Medicare Advantage,NV
+2792,Medicare Advantage,GA
+2793,Medicaid,FL
+2794,Medicare Advantage,NY
+2795,Medicaid,NV
+2796,Medicaid,AZ
+2797,Medicare Advantage,AZ
+2798,Medicaid,AZ
+2799,Medicare Advantage,AZ
+2800,Medicare Advantage,AZ
+2801,Medicaid,OH
+2802,Commercial,GA
+2803,Medicaid,OH
+2804,Medicaid,NV
+2805,Medicare Advantage,NV
+2806,Medicare Advantage,NY
+2807,Medicaid,FL
+2808,Medicare Advantage,TX
+2809,Medicare Advantage,TX
+2810,Commercial,FL
+2811,Commercial,FL
+2812,Medicare Advantage,OH
+2813,Commercial,NV
+2814,Medicare Advantage,TX
+2815,Commercial,AZ
+2816,Medicaid,NV
+2817,Medicaid,CA
+2818,Medicaid,GA
+2819,Medicare Advantage,NY
+2820,Commercial,NY
+2821,Medicare Advantage,GA
+2822,Medicaid,NV
+2823,Medicare Advantage,OH
+2824,Medicaid,NV
+2825,Medicare Advantage,NV
+2826,Medicare Advantage,FL
+2827,Medicare Advantage,OH
+2828,Medicaid,FL
+2829,Medicaid,GA
+2830,Medicaid,NY
+2831,Medicaid,OH
+2832,Medicaid,NY
+2833,Medicare Advantage,OH
+2834,Medicare Advantage,NY
+2835,Medicaid,AZ
+2836,Medicaid,CA
+2837,Medicare Advantage,CA
+2838,Medicaid,OH
+2839,Medicaid,NY
+2840,Medicare Advantage,OH
+2841,Medicare Advantage,GA
+2842,Medicare Advantage,NV
+2843,Medicaid,FL
+2844,Medicaid,CA
+2845,Commercial,AZ
+2846,Commercial,GA
+2847,Commercial,NV
+2848,Medicare Advantage,AZ
+2849,Commercial,OH
+2850,Commercial,GA
+2851,Medicare Advantage,NY
+2852,Medicaid,AZ
+2853,Commercial,NV
+2854,Commercial,TX
+2855,Medicaid,OH
+2856,Medicaid,TX
+2857,Medicaid,GA
+2858,Medicaid,NV
+2859,Medicare Advantage,FL
+2860,Commercial,AZ
+2861,Medicaid,TX
+2862,Commercial,NY
+2863,Medicare Advantage,FL
+2864,Medicaid,AZ
+2865,Commercial,AZ
+2866,Commercial,CA
+2867,Medicare Advantage,OH
+2868,Medicaid,AZ
+2869,Medicaid,AZ
+2870,Medicaid,TX
+2871,Commercial,FL
+2872,Medicaid,FL
+2873,Medicare Advantage,CA
+2874,Medicare Advantage,NY
+2875,Medicare Advantage,OH
+2876,Commercial,OH
+2877,Medicaid,TX
+2878,Medicare Advantage,AZ
+2879,Medicaid,AZ
+2880,Medicaid,AZ
+2881,Medicare Advantage,GA
+2882,Medicaid,OH
+2883,Medicare Advantage,CA
+2884,Medicaid,CA
+2885,Medicare Advantage,NY
+2886,Medicare Advantage,OH
+2887,Commercial,FL
+2888,Medicaid,TX
+2889,Medicare Advantage,OH
+2890,Medicare Advantage,NY
+2891,Commercial,AZ
+2892,Commercial,FL
+2893,Medicaid,OH
+2894,Medicaid,AZ
+2895,Commercial,OH
+2896,Commercial,CA
+2897,Medicaid,TX
+2898,Medicaid,NY
+2899,Commercial,AZ
+2900,Medicaid,NV
+2901,Medicaid,GA
+2902,Medicaid,NV
+2903,Medicaid,NV
+2904,Medicare Advantage,NV
+2905,Medicare Advantage,GA
+2906,Medicare Advantage,CA
+2907,Medicare Advantage,AZ
+2908,Commercial,FL
+2909,Commercial,NV
+2910,Medicaid,CA
+2911,Medicare Advantage,OH
+2912,Medicaid,OH
+2913,Commercial,CA
+2914,Medicare Advantage,TX
+2915,Medicare Advantage,FL
+2916,Medicare Advantage,NV
+2917,Medicare Advantage,NV
+2918,Medicaid,GA
+2919,Medicaid,GA
+2920,Commercial,GA
+2921,Medicare Advantage,AZ
+2922,Commercial,NV
+2923,Commercial,NV
+2924,Medicare Advantage,TX
+2925,Commercial,TX
+2926,Commercial,NV
+2927,Medicaid,NY
+2928,Commercial,NY
+2929,Commercial,NY
+2930,Medicare Advantage,AZ
+2931,Medicare Advantage,OH
+2932,Medicare Advantage,GA
+2933,Medicare Advantage,NY
+2934,Commercial,AZ
+2935,Commercial,FL
+2936,Medicaid,CA
+2937,Commercial,NY
+2938,Medicare Advantage,FL
+2939,Medicare Advantage,FL
+2940,Medicare Advantage,NY
+2941,Commercial,CA
+2942,Medicare Advantage,NY
+2943,Commercial,NY
+2944,Medicaid,TX
+2945,Commercial,GA
+2946,Medicaid,AZ
+2947,Commercial,CA
+2948,Commercial,TX
+2949,Commercial,NV
+2950,Commercial,OH
+2951,Medicare Advantage,NY
+2952,Medicare Advantage,AZ
+2953,Medicare Advantage,NV
+2954,Commercial,GA
+2955,Medicare Advantage,GA
+2956,Commercial,OH
+2957,Commercial,CA
+2958,Commercial,NY
+2959,Medicaid,TX
+2960,Medicare Advantage,FL
+2961,Medicare Advantage,TX
+2962,Commercial,NY
+2963,Commercial,TX
+2964,Commercial,CA
+2965,Commercial,FL
+2966,Medicaid,CA
+2967,Medicaid,NY
+2968,Medicare Advantage,CA
+2969,Medicare Advantage,NY
+2970,Commercial,NY
+2971,Medicare Advantage,FL
+2972,Medicare Advantage,NV
+2973,Commercial,FL
+2974,Medicare Advantage,GA
+2975,Commercial,FL
+2976,Commercial,AZ
+2977,Commercial,NY
+2978,Medicare Advantage,NV
+2979,Medicaid,TX
+2980,Medicaid,CA
+2981,Medicare Advantage,OH
+2982,Medicaid,CA
+2983,Commercial,TX
+2984,Medicaid,OH
+2985,Medicare Advantage,TX
+2986,Medicare Advantage,NV
+2987,Medicaid,OH
+2988,Medicare Advantage,GA
+2989,Medicaid,TX
+2990,Medicare Advantage,FL
+2991,Medicaid,AZ
+2992,Commercial,AZ
+2993,Medicare Advantage,AZ
+2994,Medicare Advantage,AZ
+2995,Medicaid,NV
+2996,Commercial,GA
+2997,Commercial,CA
+2998,Medicaid,CA
+2999,Commercial,GA
+3000,Medicaid,NV
