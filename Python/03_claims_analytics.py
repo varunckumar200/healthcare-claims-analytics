@@ -8,6 +8,7 @@ import csv
 from collections import defaultdict
 from pathlib import Path
 
+
 # --------------------------------------------------
 # 1. Define project directories
 # --------------------------------------------------
@@ -18,11 +19,13 @@ OUTPUT_DIR = PROJECT_DIR / "outputs"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+
 # --------------------------------------------------
 # 2. Define a function to read CSV files
 # --------------------------------------------------
 
 def read_csv(filename):
+
     file_path = DATA_DIR / filename
 
     with open(file_path, mode="r", newline="", encoding="utf-8") as file:
@@ -34,6 +37,7 @@ def read_csv(filename):
 # --------------------------------------------------
 
 def export_csv(filename, fieldnames, records):
+
     file_path = OUTPUT_DIR / filename
 
     with open(file_path, mode="w", newline="", encoding="utf-8") as file:
@@ -56,6 +60,7 @@ print("=" * 70)
 print("HEALTHCARE CLAIMS ANALYTICS")
 print("=" * 70)
 
+
 # --------------------------------------------------
 # 5. Create member-to-LOB lookup
 # --------------------------------------------------
@@ -65,6 +70,7 @@ member_lob = {
     for record in members
 }
 
+
 # --------------------------------------------------
 # 6. Calculate member months by LOB
 # --------------------------------------------------
@@ -72,8 +78,10 @@ member_lob = {
 member_months = defaultdict(float)
 
 for record in enrollment:
+
     lob = member_lob[record["member_id"]]
     member_months[lob] += float(record["member_months"])
+
 
 # --------------------------------------------------
 # 7. Aggregate claims by LOB
@@ -88,6 +96,7 @@ lob_claims = defaultdict(lambda: {
 })
 
 for record in claims:
+
     lob = member_lob[record["member_id"]]
 
     incurred = float(record["incurred_amount"])
@@ -103,6 +112,7 @@ for record in claims:
 
     elif status == "Pending":
         lob_claims[lob]["pending_claim_count"] += 1
+
 
 # --------------------------------------------------
 # 8. Calculate core actuarial metrics by LOB
@@ -151,8 +161,9 @@ for lob in sorted(lob_claims):
     print(f"Claims per 1,000 Member Months: {utilization:,.2f}")
     print(f"Average Incurred Cost per Claim: ${average_claim_cost:,.2f}")
 
+
 # --------------------------------------------------
-# 9. Analyze service category costs
+# 9. Analyze service category costs by LOB
 # --------------------------------------------------
 
 print("\n" + "=" * 70)
@@ -207,8 +218,10 @@ for (lob, category), data in sorted(category_results.items()):
         f"Cost Share: {cost_share:.2f}%"
     )
 
+
 # --------------------------------------------------
-# 9A. Calculate average incurred cost by service category
+# 9A. Calculate average cost and overall cost share
+# by service category across all lines of business
 # --------------------------------------------------
 
 print("\nAVERAGE INCURRED COST BY SERVICE CATEGORY")
@@ -226,6 +239,11 @@ for record in claims:
     overall_category_results[category]["claim_count"] += 1
     overall_category_results[category]["incurred_amount"] += incurred
 
+total_incurred_all_categories = sum(
+    data["incurred_amount"]
+    for data in overall_category_results.values()
+)
+
 average_category_output = []
 
 for category, data in sorted(
@@ -236,21 +254,31 @@ for category, data in sorted(
 
     claim_count = data["claim_count"]
     incurred = data["incurred_amount"]
+
     average_cost = incurred / claim_count
+
+    percentage_of_total = (
+        incurred / total_incurred_all_categories * 100
+        if total_incurred_all_categories > 0 else 0
+    )
 
     average_category_output.append({
         "service_category": category,
         "total_claims": claim_count,
         "total_incurred": round(incurred, 2),
-        "average_cost_per_claim": round(average_cost, 2)
+        "average_cost_per_claim": round(average_cost, 2),
+        "percentage_of_total": round(percentage_of_total, 2)
     })
 
     print(
         f"{category} | "
         f"Claims: {claim_count:,} | "
         f"Total Incurred: ${incurred:,.2f} | "
-        f"Average Cost per Claim: ${average_cost:,.2f}"
+        f"Average Cost per Claim: ${average_cost:,.2f} | "
+        f"Percentage of Total: {percentage_of_total:.2f}%"
     )
+
+
 # --------------------------------------------------
 # 10. Analyze paid versus incurred claims
 # --------------------------------------------------
@@ -294,6 +322,7 @@ for lob in sorted(lob_claims):
     print(f"Paid as % of Incurred: {paid_percentage:.2f}%")
     print(f"Paid Claim Count: {data['paid_claim_count']:,}")
     print(f"Pending Claim Count: {data['pending_claim_count']:,}")
+
 
 # --------------------------------------------------
 # 11. Export analytical results
@@ -349,10 +378,12 @@ export_csv(
         "service_category",
         "total_claims",
         "total_incurred",
-        "average_cost_per_claim"
+        "average_cost_per_claim",
+        "percentage_of_total"
     ],
     average_category_output
 )
+
 
 # --------------------------------------------------
 # 12. Final summary
