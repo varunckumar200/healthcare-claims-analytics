@@ -145,6 +145,16 @@ The project demonstrates analytical techniques relevant to:
 - VBA (planned)
 - GitHub
 
+## Population Size and Claims Volatility
+
+The project uses a synthetic dataset containing 2,000 members, 24,000 monthly enrollment records, and 30,000 claims across Commercial, Medicaid, and Medicare Advantage lines of business.
+
+The relatively small population may result in greater claims volatility than would typically be observed in a larger insurance portfolio. Individual high-cost or late-developing claims may have a disproportionate impact on incurred claims, PMPM, paid-versus-incurred comparisons, and claims development patterns.
+
+Observed changes in claims costs may reflect random variation or payment timing rather than genuine changes in utilization or underlying medical cost trends.
+
+These limitations apply across the project's analytical components. The results are intended to demonstrate programming, data analysis, and actuarial methodologies rather than establish credible production-level pricing or reserve estimates.
+
 ## Data Disclaimer
 
 All data used in this project is synthetic and generated for educational and portfolio demonstration purposes.
