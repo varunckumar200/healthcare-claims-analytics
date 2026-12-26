@@ -208,6 +208,50 @@ for (lob, category), data in sorted(category_results.items()):
     )
 
 # --------------------------------------------------
+# 9A. Calculate average incurred cost by service category
+# --------------------------------------------------
+
+print("\nAVERAGE INCURRED COST BY SERVICE CATEGORY")
+
+overall_category_results = defaultdict(lambda: {
+    "claim_count": 0,
+    "incurred_amount": 0.0
+})
+
+for record in claims:
+
+    category = record["service_category"]
+    incurred = float(record["incurred_amount"])
+
+    overall_category_results[category]["claim_count"] += 1
+    overall_category_results[category]["incurred_amount"] += incurred
+
+average_category_output = []
+
+for category, data in sorted(
+    overall_category_results.items(),
+    key=lambda item: item[1]["incurred_amount"] / item[1]["claim_count"],
+    reverse=True
+):
+
+    claim_count = data["claim_count"]
+    incurred = data["incurred_amount"]
+    average_cost = incurred / claim_count
+
+    average_category_output.append({
+        "service_category": category,
+        "total_claims": claim_count,
+        "total_incurred": round(incurred, 2),
+        "average_cost_per_claim": round(average_cost, 2)
+    })
+
+    print(
+        f"{category} | "
+        f"Claims: {claim_count:,} | "
+        f"Total Incurred: ${incurred:,.2f} | "
+        f"Average Cost per Claim: ${average_cost:,.2f}"
+    )
+# --------------------------------------------------
 # 10. Analyze paid versus incurred claims
 # --------------------------------------------------
 
@@ -299,6 +343,17 @@ export_csv(
     paid_results
 )
 
+export_csv(
+    "average_cost_by_category.csv",
+    [
+        "service_category",
+        "total_claims",
+        "total_incurred",
+        "average_cost_per_claim"
+    ],
+    average_category_output
+)
+
 # --------------------------------------------------
 # 12. Final summary
 # --------------------------------------------------
@@ -311,5 +366,5 @@ print(f"Lines of business analyzed: {len(lob_results)}")
 print(f"Claims analyzed: {len(claims):,}")
 print(f"Total member months: {sum(member_months.values()):,.2f}")
 
-print("\nThree analytical CSV files were generated.")
+print("\nFour analytical CSV files were generated.")
 print(f"Output directory: {OUTPUT_DIR}")
