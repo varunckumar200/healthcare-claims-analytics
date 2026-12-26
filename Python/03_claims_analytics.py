@@ -21,11 +21,10 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 # --------------------------------------------------
-# 2. Define a function to read CSV files
+# 2. Define function to read CSV files
 # --------------------------------------------------
 
 def read_csv(filename):
-
     file_path = DATA_DIR / filename
 
     with open(file_path, mode="r", newline="", encoding="utf-8") as file:
@@ -33,11 +32,10 @@ def read_csv(filename):
 
 
 # --------------------------------------------------
-# 3. Define a function to export CSV results
+# 3. Define function to export CSV files
 # --------------------------------------------------
 
 def export_csv(filename, fieldnames, records):
-
     file_path = OUTPUT_DIR / filename
 
     with open(file_path, mode="w", newline="", encoding="utf-8") as file:
@@ -49,12 +47,13 @@ def export_csv(filename, fieldnames, records):
 
 
 # --------------------------------------------------
-# 4. Load the datasets
+# 4. Load datasets
 # --------------------------------------------------
 
 members = read_csv("members.csv")
 enrollment = read_csv("member_enrollment.csv")
 claims = read_csv("claims.csv")
+
 
 print("=" * 70)
 print("HEALTHCARE CLAIMS ANALYTICS")
@@ -62,7 +61,7 @@ print("=" * 70)
 
 
 # --------------------------------------------------
-# 5. Create member-to-LOB lookup
+# 5. Create member-to-line-of-business lookup
 # --------------------------------------------------
 
 member_lob = {
@@ -72,19 +71,18 @@ member_lob = {
 
 
 # --------------------------------------------------
-# 6. Calculate member months by LOB
+# 6. Calculate member months by line of business
 # --------------------------------------------------
 
 member_months = defaultdict(float)
 
 for record in enrollment:
-
     lob = member_lob[record["member_id"]]
     member_months[lob] += float(record["member_months"])
 
 
 # --------------------------------------------------
-# 7. Aggregate claims by LOB
+# 7. Aggregate claims by line of business
 # --------------------------------------------------
 
 lob_claims = defaultdict(lambda: {
@@ -96,7 +94,6 @@ lob_claims = defaultdict(lambda: {
 })
 
 for record in claims:
-
     lob = member_lob[record["member_id"]]
 
     incurred = float(record["incurred_amount"])
@@ -115,25 +112,22 @@ for record in claims:
 
 
 # --------------------------------------------------
-# 8. Calculate core actuarial metrics by LOB
+# 8. Calculate core actuarial metrics by line of business
 # --------------------------------------------------
 
-print("\n1. CLAIMS AND EXPOSURE ANALYSIS")
+print("\n1. CLAIMS SUMMARY BY LINE OF BUSINESS")
+print("-" * 70)
 
 lob_results = []
 
 for lob in sorted(lob_claims):
-
+    claim_count = lob_claims[lob]["claim_count"]
+    incurred = lob_claims[lob]["incurred_amount"]
     exposure = member_months[lob]
-    data = lob_claims[lob]
 
-    claim_count = data["claim_count"]
-    incurred = data["incurred_amount"]
-    paid = data["paid_amount"]
+    claims_pmpm = incurred / exposure if exposure > 0 else 0
 
-    pmpm = incurred / exposure if exposure > 0 else 0
-
-    utilization = (
+    claims_per_1000 = (
         claim_count / exposure * 1000
         if exposure > 0 else 0
     )
@@ -143,156 +137,150 @@ for lob in sorted(lob_claims):
         if claim_count > 0 else 0
     )
 
-    lob_results.append({
+    result = {
         "line_of_business": lob,
         "member_months": round(exposure, 2),
         "claim_count": claim_count,
         "incurred_claims": round(incurred, 2),
-        "claims_pmpm": round(pmpm, 2),
-        "claims_per_1000_member_months": round(utilization, 2),
+        "claims_pmpm": round(claims_pmpm, 2),
+        "claims_per_1000_member_months": round(claims_per_1000, 2),
         "average_incurred_cost_per_claim": round(average_claim_cost, 2)
-    })
+    }
+
+    lob_results.append(result)
 
     print(f"\nLine of Business: {lob}")
-    print(f"Member Months: {exposure:,.2f}")
-    print(f"Claim Count: {claim_count:,}")
-    print(f"Incurred Claims: ${incurred:,.2f}")
-    print(f"Claims PMPM: ${pmpm:,.2f}")
-    print(f"Claims per 1,000 Member Months: {utilization:,.2f}")
+    print(f"Member Months: {exposure:,.0f}")
+    print(f"Total Claims: {claim_count:,}")
+    print(f"Total Incurred: ${incurred:,.2f}")
+    print(f"Claims PMPM: ${claims_pmpm:,.2f}")
+    print(f"Claims per 1,000 Member Months: {claims_per_1000:,.2f}")
     print(f"Average Incurred Cost per Claim: ${average_claim_cost:,.2f}")
 
 
 # --------------------------------------------------
-# 9. Analyze service category costs by LOB
+# 9. Calculate service category costs by line of business
 # --------------------------------------------------
 
-print("\n" + "=" * 70)
-print("2. SERVICE CATEGORY COST ANALYSIS")
-print("=" * 70)
+print("\n\n2. SERVICE CATEGORY SUMMARY BY LINE OF BUSINESS")
+print("-" * 70)
 
-category_results = defaultdict(lambda: {
+category_summary = defaultdict(lambda: {
     "claim_count": 0,
     "incurred_amount": 0.0
 })
 
-lob_category_totals = defaultdict(float)
-
 for record in claims:
-
     lob = member_lob[record["member_id"]]
     category = record["service_category"]
-
     incurred = float(record["incurred_amount"])
 
     key = (lob, category)
 
-    category_results[key]["claim_count"] += 1
-    category_results[key]["incurred_amount"] += incurred
+    category_summary[key]["claim_count"] += 1
+    category_summary[key]["incurred_amount"] += incurred
 
-    lob_category_totals[lob] += incurred
 
 category_output = []
 
-for (lob, category), data in sorted(category_results.items()):
+for key in sorted(category_summary):
+    lob, category = key
 
-    incurred = data["incurred_amount"]
-    total_lob_incurred = lob_category_totals[lob]
+    claim_count = category_summary[key]["claim_count"]
+    incurred = category_summary[key]["incurred_amount"]
+    total_lob_incurred = lob_claims[lob]["incurred_amount"]
 
-    cost_share = (
+    percentage = (
         incurred / total_lob_incurred * 100
         if total_lob_incurred > 0 else 0
     )
 
-    category_output.append({
+    result = {
         "line_of_business": lob,
         "service_category": category,
-        "claim_count": data["claim_count"],
+        "claim_count": claim_count,
         "incurred_amount": round(incurred, 2),
-        "percentage_of_lob_incurred": round(cost_share, 2)
-    })
+        "percentage_of_lob_incurred": round(percentage, 2)
+    }
+
+    category_output.append(result)
 
     print(
         f"{lob} | {category} | "
-        f"Claims: {data['claim_count']:,} | "
+        f"Claims: {claim_count:,} | "
         f"Incurred: ${incurred:,.2f} | "
-        f"Cost Share: {cost_share:.2f}%"
+        f"Share: {percentage:.2f}%"
     )
 
 
 # --------------------------------------------------
-# 9A. Calculate average cost and overall cost share
-# by service category across all lines of business
+# 9A. Calculate overall service category costs
 # --------------------------------------------------
 
-print("\nAVERAGE INCURRED COST BY SERVICE CATEGORY")
+print("\n\n3. OVERALL SERVICE CATEGORY SUMMARY")
+print("-" * 70)
 
-overall_category_results = defaultdict(lambda: {
+overall_category_summary = defaultdict(lambda: {
     "claim_count": 0,
     "incurred_amount": 0.0
 })
 
 for record in claims:
-
     category = record["service_category"]
     incurred = float(record["incurred_amount"])
 
-    overall_category_results[category]["claim_count"] += 1
-    overall_category_results[category]["incurred_amount"] += incurred
+    overall_category_summary[category]["claim_count"] += 1
+    overall_category_summary[category]["incurred_amount"] += incurred
+
 
 total_incurred_all_categories = sum(
     data["incurred_amount"]
-    for data in overall_category_results.values()
+    for data in overall_category_summary.values()
 )
 
 average_category_output = []
 
-for category, data in sorted(
-    overall_category_results.items(),
-    key=lambda item: item[1]["incurred_amount"] / item[1]["claim_count"],
-    reverse=True
-):
+for category in sorted(overall_category_summary):
+    claim_count = overall_category_summary[category]["claim_count"]
+    incurred = overall_category_summary[category]["incurred_amount"]
 
-    claim_count = data["claim_count"]
-    incurred = data["incurred_amount"]
-
-    average_cost = incurred / claim_count
+    average_cost = incurred / claim_count if claim_count > 0 else 0
 
     percentage_of_total = (
         incurred / total_incurred_all_categories * 100
         if total_incurred_all_categories > 0 else 0
     )
 
-    average_category_output.append({
+    result = {
         "service_category": category,
         "total_claims": claim_count,
         "total_incurred": round(incurred, 2),
         "average_cost_per_claim": round(average_cost, 2),
         "percentage_of_total": round(percentage_of_total, 2)
-    })
+    }
 
-    print(
-        f"{category} | "
-        f"Claims: {claim_count:,} | "
-        f"Total Incurred: ${incurred:,.2f} | "
-        f"Average Cost per Claim: ${average_cost:,.2f} | "
-        f"Percentage of Total: {percentage_of_total:.2f}%"
-    )
+    average_category_output.append(result)
+
+    print(f"\nService Category: {category}")
+    print(f"Total Claims: {claim_count:,}")
+    print(f"Total Incurred: ${incurred:,.2f}")
+    print(f"Average Cost per Claim: ${average_cost:,.2f}")
+    print(f"Share of Total Incurred: {percentage_of_total:.2f}%")
 
 
 # --------------------------------------------------
-# 10. Analyze paid versus incurred claims
+# 10. Compare paid and incurred claims
 # --------------------------------------------------
 
-print("\n" + "=" * 70)
-print("3. PAID VERSUS INCURRED ANALYSIS")
-print("=" * 70)
+print("\n\n4. PAID VERSUS INCURRED CLAIMS")
+print("-" * 70)
 
 paid_results = []
 
 for lob in sorted(lob_claims):
-
     data = lob_claims[lob]
 
+    claim_count = data["claim_count"]
     incurred = data["incurred_amount"]
     paid = data["paid_amount"]
 
@@ -305,6 +293,7 @@ for lob in sorted(lob_claims):
 
     result = {
         "line_of_business": lob,
+        "claim_count": claim_count,
         "incurred_claims": round(incurred, 2),
         "paid_claims": round(paid, 2),
         "incurred_minus_paid": round(unpaid_difference, 2),
@@ -316,10 +305,11 @@ for lob in sorted(lob_claims):
     paid_results.append(result)
 
     print(f"\nLine of Business: {lob}")
-    print(f"Incurred Claims: ${incurred:,.2f}")
-    print(f"Paid Claims: ${paid:,.2f}")
+    print(f"Total Claims: {claim_count:,}")
+    print(f"Total Incurred: ${incurred:,.2f}")
+    print(f"Total Paid: ${paid:,.2f}")
     print(f"Incurred Minus Paid: ${unpaid_difference:,.2f}")
-    print(f"Paid as % of Incurred: {paid_percentage:.2f}%")
+    print(f"Paid as Percentage of Incurred: {paid_percentage:.2f}%")
     print(f"Paid Claim Count: {data['paid_claim_count']:,}")
     print(f"Pending Claim Count: {data['pending_claim_count']:,}")
 
@@ -328,9 +318,8 @@ for lob in sorted(lob_claims):
 # 11. Export analytical results
 # --------------------------------------------------
 
-print("\n" + "=" * 70)
-print("4. EXPORTING ANALYTICAL RESULTS")
-print("=" * 70)
+print("\n\n5. EXPORTING ANALYTICAL RESULTS")
+print("-" * 70)
 
 export_csv(
     "claims_summary_by_lob.csv",
@@ -362,6 +351,7 @@ export_csv(
     "paid_vs_incurred_summary.csv",
     [
         "line_of_business",
+        "claim_count",
         "incurred_claims",
         "paid_claims",
         "incurred_minus_paid",
@@ -393,9 +383,9 @@ print("\n" + "=" * 70)
 print("ANALYSIS COMPLETE")
 print("=" * 70)
 
-print(f"Lines of business analyzed: {len(lob_results)}")
-print(f"Claims analyzed: {len(claims):,}")
-print(f"Total member months: {sum(member_months.values()):,.2f}")
+print(f"Members Analyzed: {len(members):,}")
+print(f"Enrollment Records: {len(enrollment):,}")
+print(f"Claims Analyzed: {len(claims):,}")
 
-print("\nFour analytical CSV files were generated.")
-print(f"Output directory: {OUTPUT_DIR}")
+print("\nFour analytical CSV files generated successfully.")
+print(f"Output Directory: {OUTPUT_DIR}")
