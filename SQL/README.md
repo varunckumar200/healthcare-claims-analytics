@@ -304,6 +304,21 @@ The analysis produced 18 projection results, representing six projection cohorts
 - Development factors are pooled across the three lines of business rather than calculated separately for each line of business.
 - The analysis estimates additional paid claims development relative to payments observed at the valuation date. It is not a production IBNR calculation or a complete estimate of ultimate claims liabilities.
 
+### 8.1 Population Size, Credibility, and Claims Volatility
+
+The synthetic dataset contains 2,000 members across Commercial, Medicaid, and Medicare Advantage lines of business. Although this provides sufficient data for demonstrating SQL queries and actuarial analytical techniques, the relatively small population may produce greater variability in claims experience than would typically be observed in a larger insurance portfolio.
+
+In particular:
+
+- Individual high-cost claims can have a disproportionate impact on aggregate incurred claims and PMPM.
+- Late-reported or late-paid claims can materially affect paid-versus-incurred comparisons and claims development patterns.
+- Changes in observed PMPM may reflect random claims volatility or payment timing rather than genuine changes in utilization or underlying medical cost trends.
+- The development factors and illustrative unpaid claims estimates may be sensitive to the limited volume of claims and the synthetic nature of the dataset.
+
+In a production actuarial setting, additional considerations would include evaluating claim-level volatility, population credibility, exposure volume, high-cost claimant impacts, historical development stability, and the appropriateness of selected development assumptions.
+
+The results in this project are intended to demonstrate analytical methods and SQL programming rather than establish credible production-level pricing or reserve estimates.
+
 ## 9. Technical Skills Demonstrated
 
 - SQL programming and query development from scratch.
