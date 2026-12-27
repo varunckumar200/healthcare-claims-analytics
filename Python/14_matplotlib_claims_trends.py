@@ -94,7 +94,7 @@ with open(DATA_DIR / "claims.csv", "r", newline="") as file:
 # 5. Calculate monthly incurred PMPM
 # --------------------------------------------------
 
-lines_of_business = sorted(member_lob_lob for member_lob_lob in set(member_lob.values()))
+lines_of_business = sorted(set(member_lob.values()))
 
 months = sorted({
     month
