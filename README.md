@@ -1,57 +1,55 @@
 # Healthcare Claims Analytics
 
-A health actuarial analytics portfolio demonstrating SQL and Python applications in **health insurance pricing, valuation, and cost of care** across Commercial, Medicaid, and Medicare Advantage lines of business.
+## Project Overview
 
-## 1. Project Overview
+This project demonstrates healthcare claims analytics and selected health actuarial techniques using SQL and Python. The analysis uses synthetic health insurance data across three lines of business:
 
-This project uses a synthetic healthcare claims dataset to demonstrate practical programming, data analysis, and actuarial methodologies relevant to health insurance.
-
-The portfolio focuses on three areas:
-
-- **Pricing:** Claims cost analysis, incurred PMPM, utilization, average claim costs, and service category cost drivers.
-- **Valuation:** Paid versus incurred claims, claims development, development factors, and illustrative unpaid claims estimates.
-- **Cost of Care (CoC):** Healthcare spending patterns, service category analysis, utilization metrics, and monthly claims trends.
-
-The project currently includes SQL and Python implementations. R, SAS, and VBA components are planned as additional portfolio projects.
-
-## 2. Dataset Overview
-
-The project uses an original synthetic healthcare claims dataset generated using Python.
-
-| Dataset characteristic | Description |
-|---|---:|
-| Members | 2,000 |
-| Monthly enrollment records | 24,000 |
-| Healthcare claims | 30,000 |
-| Reporting period | January–December 2025 |
-| Lines of business | 3 |
-| States represented | 8 |
-| Service categories | 4 |
-
-**Lines of business:**
 - Commercial
 - Medicaid
 - Medicare Advantage
 
-**Service categories:**
-- Inpatient
-- Outpatient
-- Professional
-- Pharmacy
+The project focuses on analytical techniques relevant to health actuarial **pricing, claims valuation, and cost of care**, including:
 
-### Source files
+- Claims data generation, processing, and validation
+- Medical cost and utilization analysis
+- Per Member Per Month (PMPM) calculations
+- Service category cost analysis
+- Monthly claims trends
+- Paid versus incurred claims analysis
+- Paid claims development
+- Claims development factors
+- Illustrative unpaid claims estimation
+- Statistical analysis and data visualization
+- Automated Excel reporting
 
-| File | Description | Records |
-|---|---|---:|
-| `members.csv` | Member-level information, including line of business and state | 2,000 |
-| `member_enrollment.csv` | Monthly enrollment and member-month information | 24,000 |
-| `claims.csv` | Claims containing service dates, payment information, service categories, and incurred amounts | 30,000 |
+The objective is to demonstrate how SQL and Python can be applied to healthcare claims data to support actuarial analysis and business decision-making.
 
-The data were programmatically generated using a fixed random seed to support reproducibility.
+## Dataset Overview
 
-No actual member information, patient records, or proprietary health plan data were used.
+The project uses a reproducible synthetic healthcare claims dataset generated using Python.
 
-## 3. Repository Structure
+| Dataset component | Records |
+|---|---:|
+| Members | 2,000 |
+| Member enrollment records | 24,000 |
+| Claims | 30,000 |
+| Calendar period | January–December 2025 |
+| Lines of business | 3 |
+| States | 8 |
+
+### Source Data
+
+The project uses three primary CSV files:
+
+| File | Description |
+|---|---|
+| `members.csv` | Member identifiers, lines of business, and states. |
+| `member_enrollment.csv` | Monthly enrollment records and member months. |
+| `claims.csv` | Claim identifiers, service and paid dates, service categories, incurred and paid amounts, and claim statuses. |
+
+All data are synthetic and contain no actual member or patient information.
+
+## Repository Structure
 
 ```text
 healthcare-claims-analytics/
@@ -62,312 +60,202 @@ healthcare-claims-analytics/
 │   └── claims.csv
 │
 ├── SQL/
-│   ├── README.md
-│   └── scripts/
-│       ├── 01_create_tables.sql
-│       ├── 02_data_quality_checks.sql
-│       ├── 03_claims_pmpm_by_lob.sql
-│       ├── 04_claims_utilization_by_lob.sql
-│       ├── 05_average_cost_by_category.sql
-│       ├── 06_cost_share_by_category.sql
-│       ├── 07_monthly_claims_trends.sql
-│       ├── 08_monthly_claims_pmpm.sql
-│       ├── 09_paid_vs_incurred.sql
-│       ├── 10_paid_claims_development.sql
-│       ├── 11_cumulative_paid_percentages.sql
-│       ├── 12_arithmetic_average_development_factors.sql
-│       ├── 13_volume_weighted_development_factors.sql
-│       ├── 14_cumulative_development_factors.sql
-│       └── 15_illustrative_unpaid_claims.sql
+│   ├── scripts/
+│   └── README.md
 │
 ├── Python/
 │   ├── 01_generate_synthetic_data.py
-│   ├── 02–11_standard_library_analytics_scripts.py
+│   ├── 02_data_validation.py
+│   ├── 03_claims_analytics.py
+│   ├── 04_monthly_claims_trends.py
+│   ├── 05_monthly_service_category_analysis.py
+│   ├── 06_service_category_pmpm.py
+│   ├── 07_paid_claims_development.py
+│   ├── 08_arithmetic_average_development_factors.py
+│   ├── 09_volume_weighted_development_factors.py
+│   ├── 10_cumulative_development_factors.py
+│   ├── 11_illustrative_unpaid_claims.py
 │   ├── 12_pandas_claims_analytics.py
 │   ├── 13_numpy_claims_statistics.py
 │   ├── 14_matplotlib_claims_trends.py
-│   └── 15_openpyxl_claims_report.py
+│   ├── 15_openpyxl_claims_report.py
+│   └── README.md
 │
 ├── outputs/
-│   ├── matplotlib_monthly_incurred_pmpm.png
-│   └── openpyxl_claims_report.xlsx
 │
 └── README.md
 ```
 
-The Python scripts numbered 02–11 use Python's standard library for healthcare claims processing and analytics. The numbered range above represents those scripts collectively.
+## SQL Analysis
 
-## 4. SQL Analytics
+The SQL component uses SQLite to demonstrate healthcare claims data processing, aggregation, and actuarial analysis.
 
-SQL and SQLite are used to create relational tables, validate healthcare claims data, perform analytical queries, and demonstrate claims valuation methodologies.
+### Claims Analytics and Cost of Care
 
-### 4.1 Claims Pricing and Cost of Care
+The SQL scripts include:
 
-The SQL analysis includes:
+- Claims PMPM by line of business
+- Claims utilization per 1,000 member months
+- Average incurred claim cost by service category
+- Service category share of total incurred claims
+- Monthly claims trends
+- Monthly incurred PMPM
+- Paid versus incurred claims comparisons
 
-- Incurred claims PMPM by line of business.
-- Claims utilization per 1,000 member months.
-- Average incurred claim cost by service category.
-- Service category share of total incurred claims.
-- Monthly incurred claims trends.
-- Monthly incurred claims PMPM.
-- Paid versus incurred claims analysis.
+These analyses help evaluate medical cost patterns, utilization, and differences across lines of business.
 
-These analyses demonstrate how health actuaries can examine differences in healthcare spending, utilization, and claims costs across Commercial, Medicaid, and Medicare Advantage.
+### Claims Valuation and Development
 
-### 4.2 Claims Valuation and Development
+The SQL component also demonstrates foundational claims valuation techniques:
 
-The SQL project also demonstrates:
+- Paid claims development by development month
+- Cumulative paid claim percentages
+- Arithmetic-average development factors
+- Volume-weighted development factors
+- Cumulative development factors
+- Illustrative unpaid claims estimates
 
-- Paid claims development triangles.
-- Cumulative paid claims percentages.
-- Arithmetic average age-to-age development factors.
-- Volume-weighted age-to-age development factors.
-- Cumulative development factors.
-- Illustrative additional unpaid claims development.
+The illustrative unpaid claims analysis uses a December 31, 2025 valuation date and historical paid claims development patterns.
 
-The development analysis uses service month as the claims cohort and months between service and payment as the development period.
+The development analysis uses a limited historical dataset and illustrative assumptions. It is intended to demonstrate the mechanics of claims development rather than establish production reserve estimates.
 
-### 4.3 Illustrative Unpaid Claims Development
+For additional details on the SQL methodology and individual scripts, see [`SQL/README.md`](SQL/README.md).
 
-An illustrative claims development calculation was performed using:
+## Python Analysis
 
-- Valuation date: December 31, 2025.
-- January–June 2025 service cohorts as the training period.
-- July–December 2025 service cohorts as the projection period.
-- Volume-weighted development factors.
-- Development projected through month 6.
+The Python component demonstrates data generation, validation, claims analytics, valuation calculations, statistical analysis, visualization, and automated reporting.
 
-**Illustrative additional paid claims development:**
+### Python Standard Library
 
-| Line of Business | Estimated Additional Paid Claims |
-|---|---:|
-| Commercial | $11,470,412.47 |
-| Medicaid | $13,664,438.91 |
-| Medicare Advantage | $13,351,769.81 |
-| **Total** | **$38,486,621.19** |
+The first 11 scripts demonstrate general Python programming and data processing:
 
-These estimates represent illustrative additional paid claims development under simplified assumptions. They are not production IBNR estimates or complete estimates of ultimate claims liabilities.
+- Synthetic healthcare claims data generation
+- Data quality validation
+- Claims financial and utilization analysis
+- Monthly claims trends
+- Service category analysis
+- Service category PMPM calculations
+- Paid claims development
+- Arithmetic-average development factors
+- Volume-weighted development factors
+- Cumulative development factors
+- Illustrative unpaid claims estimation
 
-Detailed SQL methodology, results, assumptions, and limitations are documented in [`SQL/README.md`](SQL/README.md).
+### Python Libraries
 
-## 5. Python Analytics
+The project also demonstrates four commonly used Python libraries:
 
-Python is used for synthetic data generation, healthcare claims analysis, numerical calculations, visualization, and Excel reporting.
+| Library | Application |
+|---|---|
+| pandas | DataFrame-based claims processing, grouping, and financial analysis. |
+| NumPy | Numerical calculations and descriptive statistics. |
+| Matplotlib | Monthly incurred PMPM trend visualization. |
+| openpyxl | Automated generation and formatting of Excel claims reports. |
 
-The project contains 15 Python scripts.
+The Python component uses these tools to demonstrate how claims data can be processed, analyzed, visualized, and transformed into reporting outputs.
 
-### 5.1 Python Standard Library
+For individual script descriptions, methodology, and additional details, see [`Python/README.md`](Python/README.md).
 
-Scripts 01–11 demonstrate Python fundamentals and standard-library capabilities, including:
+## Key Claims Reconciliation Results
 
-- Generating reproducible synthetic healthcare claims data.
-- Reading and processing CSV files.
-- Data validation and reconciliation.
-- Data manipulation and aggregation.
-- Claims cost and utilization calculations.
-- Monthly claims analysis.
-- Service category analysis.
-- PMPM calculations.
+The synthetic claims dataset contains 30,000 claims with total incurred claims of $150.7 million.
 
-These scripts demonstrate how Python can process healthcare claims data and perform actuarial calculations without relying entirely on external libraries.
-
-### 5.2 pandas
-
-**Script 12: `12_pandas_claims_analytics.py`**
-
-Uses pandas for structured data manipulation and healthcare claims analysis.
-
-Applications include:
-- Grouping claims by line of business.
-- Aggregating incurred and paid claims.
-- Calculating average incurred cost per claim.
-- Analyzing pending claims.
-- Calculating incurred and paid PMPM.
-- Summarizing claims financial performance.
-
-### 5.3 NumPy
-
-**Script 13: `13_numpy_claims_statistics.py`**
-
-Uses NumPy for numerical analysis and descriptive statistics.
-
-Demonstrates:
-- Numerical calculations.
-- Descriptive statistical measures.
-- Claims cost analysis by line of business.
-- Efficient calculations using numerical arrays.
-
-### 5.4 Matplotlib
-
-**Script 14: `14_matplotlib_claims_trends.py`**
-
-Uses Matplotlib to visualize monthly incurred claims PMPM across Commercial, Medicaid, and Medicare Advantage.
-
-The script:
-- Aggregates monthly claims and member months.
-- Calculates monthly incurred PMPM.
-- Produces a line chart comparing the three lines of business.
-- Saves the resulting visualization as a PNG file.
-
-Output: `outputs/matplotlib_monthly_incurred_pmpm.png`
-
-### 5.5 openpyxl
-
-**Script 15: `15_openpyxl_claims_report.py`**
-
-Uses openpyxl to generate a formatted Excel claims analytics report.
-
-The report includes:
-- Claim counts.
-- Member months.
-- Total incurred claims.
-- Total paid claims.
-- Average incurred cost per claim.
-- Incurred PMPM.
-- Paid PMPM.
-- Pending claims.
-
-The workbook includes formatted headers, number formats, column widths, borders, frozen panes, and autofilters.
-
-Output: `outputs/openpyxl_claims_report.xlsx`
-
-## 6. Data Quality and Validation
-
-Data quality checks were performed to identify potential issues in the synthetic dataset.
-
-Validation checks included:
-
-- Claims without matching member records.
-- Enrollment records without matching members.
-- Duplicate member-month records.
-- Duplicate claim IDs.
-- Invalid claim amounts.
-- Inconsistent claim statuses.
-- Invalid or missing enrollment months.
-- Missing or out-of-range service dates.
-- Payments occurring before service dates.
-
-The generated dataset passed the implemented data quality checks.
-
-### Claims reconciliation
-
-| Line of Business | Claim Count | Total Incurred Claims |
+| Line of business | Claim count | Incurred claims |
 |---|---:|---:|
 | Commercial | 10,227 | $51,374,035.73 |
 | Medicaid | 9,979 | $50,290,101.33 |
 | Medicare Advantage | 9,794 | $49,021,102.29 |
 | **Total** | **30,000** | **$150,685,239.35** |
 
-The Python project also includes validation of key analytical outputs, including claims counts, incurred claims, member months, and generated reporting files.
+These totals are used as reconciliation benchmarks across the claims analytics and reporting scripts.
 
-## 7. Technical Skills Demonstrated
+## Illustrative Unpaid Claims Results
 
-### SQL
-- Relational database design.
-- Table creation and data validation.
-- INNER JOIN and LEFT JOIN.
-- Common Table Expressions (CTEs).
-- Recursive CTEs.
-- Subqueries and aggregate functions.
-- GROUP BY and HAVING.
-- CASE expressions.
-- Date-based calculations.
-- Window functions and LAG.
-- Claims development triangles.
-- Development factor calculations.
-- Data reconciliation.
+The SQL unpaid claims analysis applies cumulative development factors to estimate unpaid claims as of the December 31, 2025 valuation date.
 
-### Python
-- Variables, data types, conditional logic, and loops.
-- Functions and reusable code.
-- File handling and CSV processing.
-- Dictionaries, lists, sets, and tuples.
-- Data validation and exception handling.
-- Data aggregation and manipulation.
-- pandas.
-- NumPy.
-- Matplotlib.
-- openpyxl.
-- Excel report generation.
-- Data visualization.
+| Line of business | Illustrative unpaid claims |
+|---|---:|
+| Commercial | $11,470,412.47 |
+| Medicaid | $13,664,438.91 |
+| Medicare Advantage | $13,351,769.81 |
+| **Total** | **$38,486,621.19** |
 
-### Database and Development Tools
-- SQLite.
-- DB Browser for SQLite.
-- Python.
-- Git and GitHub.
+These results are illustrative outputs based on the synthetic dataset and selected development assumptions. They are not production reserve estimates.
 
-## 8. Actuarial Applications
+## Actuarial Applications
 
-The portfolio demonstrates programming and analytical methods relevant to health insurance actuarial work.
+The project demonstrates analytical techniques relevant to several areas of health actuarial work.
 
-| Actuarial Area | Demonstrated Applications |
-|---|---|
-| Pricing | Claims PMPM, utilization, average cost, and service category cost analysis |
-| Valuation | Paid versus incurred claims, development triangles, development factors, and illustrative unpaid claims |
-| Cost of Care | Service category spending, monthly claims trends, and utilization analysis |
-| Financial Reporting | Claims summaries, Excel reporting, and financial performance metrics |
-| Data Analytics | Data validation, reconciliation, aggregation, and visualization |
+### Pricing
 
-These methods are relevant to health insurance pricing, Medicaid and Medicare Advantage valuation, commercial health analytics, medical economics, and claims financial reporting.
+- Evaluate historical incurred PMPM and average claim costs.
+- Compare claims experience across Commercial, Medicaid, and Medicare Advantage.
+- Examine service category spending and utilization patterns.
+- Identify potential medical cost drivers for further pricing investigation.
+- Evaluate differences in historical claims experience across lines of business.
 
-## 9. Methodological Limitations
+### Claims Valuation
 
-The dataset and analytical methods are intended for educational and portfolio demonstration purposes.
+- Analyze paid claims development patterns.
+- Calculate arithmetic-average and volume-weighted development factors.
+- Calculate cumulative development factors.
+- Apply development factors to estimate illustrative unpaid claims.
+- Evaluate the potential impact of claims reporting and payment patterns on observed results.
 
-Important limitations include:
+### Cost of Care and Medical Economics
 
-- The dataset is synthetic and does not represent actual healthcare claims experience.
-- The dataset contains 2,000 members and may exhibit greater claims volatility than a larger insurance portfolio.
-- Randomly generated claims do not intentionally incorporate realistic seasonality, changes in utilization, or underlying medical cost trends.
-- Claims development is projected only through development month 6.
-- Pending claims are excluded from the paid claims development triangle.
-- Development factors are pooled across the three lines of business rather than independently selected for each line.
-- The illustrative unpaid claims calculation is not a production IBNR estimate or a complete ultimate claims liability calculation.
-- The project does not constitute a complete health insurance rate development or rating model.
+- Analyze monthly incurred claims and PMPM trends.
+- Examine service category spending and cost distribution.
+- Compare utilization and claims experience across lines of business.
+- Identify areas for additional investigation into medical cost trends and drivers.
 
-Actual actuarial pricing and valuation work would require additional data, appropriate assumptions, credibility considerations, methodology evaluation, and actuarial judgment.
+## Validation and Quality Checks
 
-## 10. Data Disclaimer
+The project incorporates validation and reconciliation checks, including:
 
-All member, enrollment, and claims records are synthetic and were generated specifically for this portfolio project.
+- Record count verification
+- Duplicate record checks
+- Missing or invalid data checks
+- Member and claims relationship checks
+- Enrollment and member month validation
+- Service date and paid date checks
+- Claims amount and status validation
+- Reconciliation of total claims and incurred amounts
+- Independent verification of generated Excel reporting outputs
 
-No actual member information, patient records, proprietary company data, or confidential information is included.
+These checks help ensure that the analytical outputs are consistent with the underlying synthetic dataset.
 
-Results are illustrative and should not be interpreted as actual health plan experience, financial results, pricing recommendations, or production actuarial estimates.
+## Limitations and Assumptions
 
-## 11. Project Status
+- **Synthetic data:** All data are artificially generated for educational and portfolio demonstration purposes and do not represent actual health insurance claims experience.
+- **Limited membership and claims volume:** The dataset contains only 2,000 members and 30,000 claims. In a relatively small population, a single large or late-developing claim can materially affect incurred PMPM, paid-to-incurred differences, and claims development patterns. Apparent changes in PMPM or utilization may reflect individual claim volatility rather than an underlying change in healthcare costs or utilization trends. Larger and more credible experience would be needed to distinguish genuine trends from random variation.
+- **Illustrative development factors:** Claims development factors are calculated using limited synthetic experience and should not be interpreted as production actuarial assumptions.
+- **Limited development period:** The illustrative unpaid claims analysis uses selected development periods and assumptions rather than a comprehensive evaluation of all possible claims development patterns.
+- **No production reserve certification:** The unpaid claims estimates are demonstrations of development methodology, not actuarial reserve recommendations or financial reporting conclusions.
+- **No complete rate development:** The pricing-related analyses examine historical claims costs and utilization but do not constitute a complete health insurance rate development or filing.
 
-### Completed
-- Synthetic healthcare dataset generation.
-- SQL database structure and data quality checks.
-- SQL claims and utilization analytics.
-- SQL paid claims development analysis.
-- SQL illustrative unpaid claims calculations.
-- SQL methodology and results documentation.
-- Python standard-library analytics.
-- Python pandas, NumPy, Matplotlib, and openpyxl projects.
-- Python analytical output validation.
-- Excel claims reporting.
-- Monthly claims PMPM visualization.
+## Tools and Technologies
 
-### Planned / In Development
-- R healthcare claims analytics.
-- SAS healthcare claims analytics.
-- VBA actuarial reporting automation.
+- SQL
+- SQLite
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- openpyxl
+- CSV data processing
+- Excel reporting
 
-## 12. Project Objective
+## Future Enhancements
 
-The objective is to demonstrate the practical application of programming and analytical tools to healthcare actuarial problems.
+Potential future extensions include:
 
-Rather than focusing exclusively on programming syntax, the portfolio emphasizes the ability to:
+- R-based statistical and healthcare claims analysis
+- SAS-based claims processing and actuarial reporting
+- VBA-based Excel reporting automation
+- Additional pricing and medical cost trend analysis
+- Expanded claims valuation and sensitivity analysis
 
-1. Identify a relevant healthcare actuarial business question.
-2. Process and validate healthcare claims and enrollment data.
-3. Apply appropriate analytical calculations and methodologies.
-4. Reconcile and validate results.
-5. Interpret outputs in an actuarial business context.
-6. Communicate findings through structured reports and visualizations.
+## Disclaimer
 
-The portfolio is designed to demonstrate technical development and analytical problem-solving relevant to health actuarial pricing, valuation, and cost-of-care roles across Medicaid, Medicare Advantage, and Commercial insurance.
+This is an independent learning and portfolio project. It demonstrates SQL, Python, and selected health actuarial analytical techniques using synthetic data. It does not represent production work performed for a prior employer and should not be used for actual insurance pricing, financial reporting, or reserve setting.
