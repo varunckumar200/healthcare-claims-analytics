@@ -1,0 +1,4 @@
+line_of_business,member_months,claim_count,incurred_claims,claims_pmpm,claims_per_1000_member_months,average_incurred_cost_per_claim
+Commercial,8136.0,10227,51374035.73,6314.41,1257.01,5023.37
+Medicaid,7908.0,9979,50290101.33,6359.4,1261.89,5039.59
+Medicare Advantage,7956.0,9794,49021102.29,6161.53,1231.02,5005.22

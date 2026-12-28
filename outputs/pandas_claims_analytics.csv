@@ -1,0 +1,4 @@
+line_of_business,claim_count,incurred_amount,paid_amount,average_incurred_per_claim,pending_claims,member_months,incurred_pmpm,paid_pmpm,claims_per_1000_member_months,paid_to_incurred_percentage
+Commercial,10227,51374035.73,43823181.73,5023.37,1482,8136,6314.41,5386.33,1257.01,85.3
+Medicaid,9979,50290101.33,42731722.35,5039.59,1509,7908,6359.4,5403.61,1261.89,84.97
+Medicare Advantage,9794,49021102.29,41729564.67,5005.22,1455,7956,6161.53,5245.04,1231.02,85.13

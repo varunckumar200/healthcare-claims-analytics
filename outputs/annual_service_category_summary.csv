@@ -1,0 +1,13 @@
+line_of_business,service_category,claim_count,incurred_claims,paid_claims,average_incurred_per_claim,share_of_lob_incurred_percentage
+Commercial,Inpatient,2598,13396465.9,11309231.93,5156.45,26.08
+Commercial,Outpatient,2552,12822413.74,10989924.44,5024.46,24.96
+Commercial,Pharmacy,2589,12720980.4,10878050.64,4913.47,24.76
+Commercial,Professional,2488,12434175.69,10645974.72,4997.66,24.2
+Medicaid,Inpatient,2494,12736101.58,10914572.62,5106.7,25.33
+Medicaid,Outpatient,2495,12339196.55,10365389.88,4945.57,24.54
+Medicaid,Pharmacy,2586,13050513.33,11119874.12,5046.6,25.95
+Medicaid,Professional,2404,12164289.87,10331885.73,5060.02,24.19
+Medicare Advantage,Inpatient,2496,12597698.35,10557113.16,5047.15,25.7
+Medicare Advantage,Outpatient,2423,12155391.2,10318696.12,5016.67,24.8
+Medicare Advantage,Pharmacy,2447,12172760.92,10552866.52,4974.57,24.83
+Medicare Advantage,Professional,2428,12095251.82,10300888.87,4981.57,24.67

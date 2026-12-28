@@ -1,0 +1,4 @@
+line_of_business,claim_count,total_incurred,mean_incurred,median_incurred,standard_deviation,minimum_incurred,25th_percentile,75th_percentile,90th_percentile,maximum_incurred
+Commercial,10227,51374035.73,5023.37,5009.32,2871.28,50.85,2536.26,7509.18,8993.58,9999.43
+Medicaid,9979,50290101.33,5039.59,5081.36,2870.19,50.51,2535.2,7518.47,8990.03,9998.95
+Medicare Advantage,9794,49021102.29,5005.22,4988.2,2879.13,50.38,2500.47,7498.69,9019.53,9999.98

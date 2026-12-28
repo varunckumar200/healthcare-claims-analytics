@@ -1,0 +1,4 @@
+line_of_business,claim_count,incurred_claims,paid_claims,incurred_minus_paid,paid_as_percentage_of_incurred,paid_claim_count,pending_claim_count
+Commercial,10227,51374035.73,43823181.73,7550854.0,85.3,8745,1482
+Medicaid,9979,50290101.33,42731722.35,7558378.98,84.97,8470,1509
+Medicare Advantage,9794,49021102.29,41729564.67,7291537.62,85.13,8339,1455

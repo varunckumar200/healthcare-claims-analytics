@@ -1,0 +1,5 @@
+service_category,total_claims,total_incurred,average_cost_per_claim,percentage_of_total
+Inpatient,7588,38730265.83,5104.15,25.7
+Outpatient,7470,37317001.49,4995.58,24.76
+Pharmacy,7622,37944254.65,4978.25,25.18
+Professional,7320,36693717.38,5012.8,24.35
