@@ -170,6 +170,8 @@ Monthly incurred claims PMPM was calculated by dividing monthly incurred claims 
 
 This analysis demonstrates how claims costs can be monitored relative to enrollment over time.
 
+Monthly incurred PMPM is not fully decomposed into utilization, unit cost, and service mix. Further analysis of these components would help identify the underlying drivers of healthcare cost changes and distinguish changes in service utilization from changes in average claim costs and service category composition.
+
 ## 6. Paid Versus Incurred Claims
 
 Paid and incurred claims were compared by line of business. Unpaid claims were calculated as incurred claims minus paid claims.
@@ -260,6 +262,14 @@ Cumulative development factors (CDFs) were calculated by multiplying the applica
 
 The development month 6 CDF is 1.0000 because no additional development periods are included beyond month 6.
 
+**Development Methodology Sensitivity**
+
+Both arithmetic-average and volume-weighted development factors were evaluated to assess the sensitivity of claims development estimates to the selected averaging methodology.
+
+The newest development interval produced an arithmetic-average factor of 8.0280 compared with a volume-weighted factor of 7.4004. The resulting cumulative development factors at development month 0 were 42.41 and 39.00, respectively. Differences were substantially smaller at more mature development ages.
+
+This comparison demonstrates that the selected development methodology can affect estimated unpaid claims, particularly for less mature periods. Neither approach is universally superior; methodology selection should consider the underlying claims experience, volume, stability, and actuarial judgment.
+
 ## 8. Illustrative Unpaid Claims Development
 
 An additional SQL analysis estimates illustrative additional paid claims development by line of business.
@@ -303,6 +313,7 @@ The analysis produced 18 projection results, representing six projection cohorts
 - Pending claims are excluded from the paid-claims development triangle.
 - Development factors are pooled across the three lines of business rather than calculated separately for each line of business.
 - The analysis estimates additional paid claims development relative to payments observed at the valuation date. It is not a production IBNR calculation or a complete estimate of ultimate claims liabilities.
+- Limited integration of claims development and PMPM trends: The project estimates additional paid claims development using historical development factors. However, these estimates are not incorporated into the monthly incurred PMPM trend analysis to produce completion-adjusted PMPM results. Integrating claims development estimates with monthly PMPM trends would provide a more complete view of underlying healthcare cost patterns.
 
 ### 8.1 Population Size, Credibility, and Claims Volatility
 
