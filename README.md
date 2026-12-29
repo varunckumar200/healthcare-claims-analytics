@@ -233,6 +233,9 @@ These checks help ensure that the analytical outputs are consistent with the und
 - **Limited development period:** The illustrative unpaid claims analysis uses selected development periods and assumptions rather than a comprehensive evaluation of all possible claims development patterns.
 - **No production reserve certification:** The unpaid claims estimates are demonstrations of development methodology, not actuarial reserve recommendations or financial reporting conclusions.
 - **No complete rate development:** The pricing-related analyses examine historical claims costs and utilization but do not constitute a complete health insurance rate development or filing.
+- **Limited PMPM decomposition:** Monthly incurred PMPM trends are not fully decomposed into utilization, unit cost, and service mix. Additional analysis of these components would help identify the underlying drivers of healthcare cost changes.
+- **Limited claims completion analysis:** The analysis does not explicitly quantify the estimated versus developed portion of the latest month's incurred claims. Further claims run-out analysis would help assess the maturity and uncertainty of recent PMPM trends.
+- **Development methodology sensitivity:** Arithmetic-average and volume-weighted development factors produce different estimates, particularly for the newest development age. Neither methodology is established as universally superior, and the choice of development approach can affect estimated unpaid claims.
 
 ## Tools and Technologies
 
