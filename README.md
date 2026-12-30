@@ -88,7 +88,9 @@ healthcare-claims-analytics/
 │   └── README.md
 │
 ├── outputs/
+│   ├── [SQL and Python output files]
 │   └── R/
+│       └── [R output files]
 │
 └── README.md
 ```
