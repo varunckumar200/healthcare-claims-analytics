@@ -60,7 +60,7 @@ These files are located in the repository's `data/` directory.
 |---|---|
 | `07_paid_claims_development.py` | Organizes paid claims into development periods for claims development analysis. |
 | `08_arithmetic_average_development_factors.py` | Calculates arithmetic-average development factors. |
-| `09_volume_weighted_development_factors.py` | Calculates volume-weighted development factors. |
+| `09_volume_weighted_development_factors.py` | Calculates volume-weighted development factors using cumulative paid claim dollars as weights. |
 | `10_cumulative_development_factors.py` | Calculates cumulative development factors. |
 | `11_illustrative_unpaid_claims.py` | Applies development factors to estimate illustrative unpaid claims. |
 
@@ -99,6 +99,14 @@ Using the project's development methodology and a valuation date of December 31,
 
 These are illustrative estimates based on synthetic experience, not production reserve recommendations.
 
+### Development Methodology Sensitivity
+
+Both arithmetic-average and volume-weighted development factors were evaluated to assess the sensitivity of claims development estimates to the selected averaging methodology.
+
+The least mature development interval produced an arithmetic-average factor of 8.0280 compared with a volume-weighted factor of 7.4004. When these respective methods are applied across all development intervals, the resulting cumulative development factors at development month 0 are approximately 42.41 and 39.00, respectively. Differences were substantially smaller at more mature development ages.
+
+This comparison demonstrates how development-factor selection can influence estimated unpaid claims, particularly for less mature claims experience.
+
 ## Actuarial Applications
 
 ### Pricing
@@ -128,9 +136,22 @@ The scripts include validation checks and reconciliation against expected datase
 
 The dataset is intentionally small, with 2,000 members and 30,000 claims. Individual large or late-developing claims may materially affect incurred PMPM, paid-to-incurred differences, and development patterns. Observed changes may reflect individual claim volatility rather than underlying healthcare cost trends.
 
-The claims development and unpaid claims estimates use simplified illustrative assumptions. They do not represent a comprehensive actuarial reserving methodology or production-ready estimates.
+The claims development analysis uses a valuation date of December 31, 2025, and projects development through month 6. Pending claims are excluded from the paid claims development triangle. Development factors are pooled across lines of business rather than independently selected for each line of business.
 
-Additional enhancements could include larger datasets, additional rating variables, trend analysis, risk adjustment, credibility analysis, and more advanced statistical modeling.
+The arithmetic-average and volume-weighted development methodologies are both evaluated. The volume-weighted methodology uses cumulative paid claim dollars as weights. Neither methodology is established as inherently more accurate by this illustrative analysis.
+
+The unpaid claims estimates represent additional future paid amounts relative to payments observed at the valuation date. They are not a complete incurred ultimate or IBNR calculation, and the development estimates are not incorporated into the monthly incurred PMPM analysis to produce completion-adjusted PMPM.
+
+The project also has opportunities to strengthen the connection between claims development and healthcare cost trends. Monthly incurred PMPM is not fully decomposed into utilization, unit cost, and service mix, limiting the ability to isolate the underlying drivers of cost changes. Additionally, the analysis does not explicitly quantify the estimated versus developed portion of the latest month's incurred claims.
+
+Additional enhancements could include larger datasets, additional rating variables, PMPM decomposition, claims completion analysis, completion-adjusted PMPM trends, risk adjustment, credibility analysis, and more advanced statistical modeling.
+
+## Outputs
+
+The project generates analytical outputs, including:
+
+- `outputs/matplotlib_monthly_incurred_pmpm.png` — Monthly incurred PMPM visualization by line of business.
+- `outputs/openpyxl_claims_report.xlsx` — Formatted Excel claims analytics report generated programmatically using Python.
 
 ## Disclaimer
 
