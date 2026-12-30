@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates healthcare claims analytics and selected health actuarial techniques using SQL and Python. The analysis uses synthetic health insurance data across three lines of business:
+This project demonstrates healthcare claims analytics and selected health actuarial techniques using SQL, Python, and R. The analysis uses synthetic health insurance data across three lines of business:
 
 - Commercial
 - Medicaid
@@ -19,10 +19,12 @@ The project focuses on analytical techniques relevant to health actuarial **pric
 - Paid claims development
 - Claims development factors
 - Illustrative unpaid claims estimation
-- Statistical analysis and data visualization
+- Statistical modeling and hypothesis testing
+- Frequency and severity sensitivity analysis
+- Data visualization
 - Automated Excel reporting
 
-The objective is to demonstrate how SQL and Python can be applied to healthcare claims data to support actuarial analysis and business decision-making.
+The objective is to demonstrate how SQL, Python, and R can be applied to healthcare claims data to support actuarial analysis and business decision-making.
 
 ## Dataset Overview
 
@@ -81,7 +83,12 @@ healthcare-claims-analytics/
 │   ├── 15_openpyxl_claims_report.py
 │   └── README.md
 │
+├── R/
+│   ├── 01_healthcare_claims_analysis.R
+│   └── README.md
+│
 ├── outputs/
+│   └── R/
 │
 └── README.md
 ```
@@ -123,11 +130,11 @@ For additional details on the SQL methodology and individual scripts, see [`SQL/
 
 ## Python Analysis
 
-The Python component demonstrates data generation, validation, claims analytics, valuation calculations, statistical analysis, visualization, and automated reporting.
+The Python component demonstrates data generation, validation, claims analytics, valuation calculations, data visualization, and automated reporting.
 
-### Python Standard Library
+### Claims Analytics and Valuation
 
-The first 11 scripts demonstrate general Python programming and data processing:
+The first 11 scripts demonstrate Python programming and healthcare claims analysis:
 
 - Synthetic healthcare claims data generation
 - Data quality validation
@@ -152,13 +159,56 @@ The project also demonstrates four commonly used Python libraries:
 | Matplotlib | Monthly incurred PMPM trend visualization. |
 | openpyxl | Automated generation and formatting of Excel claims reports. |
 
-The Python component uses these tools to demonstrate how claims data can be processed, analyzed, visualized, and transformed into reporting outputs.
+The Python component demonstrates how claims data can be processed, analyzed, visualized, and transformed into reporting outputs.
 
 For individual script descriptions, methodology, and additional details, see [`Python/README.md`](Python/README.md).
 
+## R Analysis
+
+The R component demonstrates statistical analysis and modeling techniques applied to synthetic healthcare claims data.
+
+### Claims Analytics and Statistical Modeling
+
+The R analysis includes:
+
+- Claims frequency and average severity by line of business
+- Incurred PMPM and claims frequency per 1,000 member months
+- Monthly incurred PMPM trends
+- Service category PMPM analysis
+- Poisson regression for claims frequency
+- Exploratory claim severity distribution analysis
+- Quantile-quantile (Q-Q) plots
+- Permutation-based ANOVA for claim severity comparisons
+- Frequency and severity sensitivity analysis
+
+### Statistical Analysis
+
+The project applies Poisson regression to investigate potential differences in claims frequency across lines of business and states.
+
+Permutation-based ANOVA uses 9,999 permutations to evaluate potential differences in average claim severity across lines of business and states.
+
+The frequency and severity sensitivity analysis demonstrates how changes in claims frequency and average severity affect incurred PMPM.
+
+These analyses provide examples of how statistical modeling and hypothesis testing can support healthcare pricing and cost-of-care investigations.
+
+### R Packages
+
+| Package | Application |
+|---|---|
+| readr | Data importing. |
+| dplyr | Data manipulation and aggregation. |
+| tidyr | Data organization and transformation. |
+| ggplot2 | Data visualization. |
+| lubridate | Date manipulation. |
+| moments | Statistical distribution analysis. |
+
+The R component generates visualizations and a CSV sensitivity analysis report.
+
+For additional details on the statistical methodology, script, and generated outputs, see [`R/README.md`](R/README.md).
+
 ## Key Claims Reconciliation Results
 
-The synthetic claims dataset contains 30,000 claims with total incurred claims of $150.7 million.
+The synthetic claims dataset contains 30,000 claims with total incurred claims of approximately $150.7 million.
 
 | Line of business | Claim count | Incurred claims |
 |---|---:|---:|
@@ -171,7 +221,7 @@ These totals are used as reconciliation benchmarks across the claims analytics a
 
 ## Illustrative Unpaid Claims Results
 
-The SQL unpaid claims analysis applies cumulative development factors to estimate unpaid claims as of the December 31, 2025 valuation date.
+The SQL unpaid claims analysis applies cumulative development factors to estimate additional future paid claims as of the December 31, 2025 valuation date.
 
 | Line of business | Illustrative unpaid claims |
 |---|---:|
@@ -180,7 +230,7 @@ The SQL unpaid claims analysis applies cumulative development factors to estimat
 | Medicare Advantage | $13,351,769.81 |
 | **Total** | **$38,486,621.19** |
 
-These results are illustrative outputs based on the synthetic dataset and selected development assumptions. They are not production reserve estimates.
+These results are illustrative outputs based on the synthetic dataset and selected development assumptions. They are not production reserve estimates or complete incurred ultimate or IBNR calculations.
 
 ## Actuarial Applications
 
@@ -192,7 +242,7 @@ The project demonstrates analytical techniques relevant to several areas of heal
 - Compare claims experience across Commercial, Medicaid, and Medicare Advantage.
 - Examine service category spending and utilization patterns.
 - Identify potential medical cost drivers for further pricing investigation.
-- Evaluate differences in historical claims experience across lines of business.
+- Apply statistical modeling to investigate differences in claims frequency and severity.
 
 ### Claims Valuation
 
@@ -207,7 +257,8 @@ The project demonstrates analytical techniques relevant to several areas of heal
 - Analyze monthly incurred claims and PMPM trends.
 - Examine service category spending and cost distribution.
 - Compare utilization and claims experience across lines of business.
-- Identify areas for additional investigation into medical cost trends and drivers.
+- Evaluate frequency and severity as potential healthcare cost drivers.
+- Identify areas for additional investigation into medical cost trends.
 
 ## Validation and Quality Checks
 
@@ -221,7 +272,7 @@ The project incorporates validation and reconciliation checks, including:
 - Service date and paid date checks
 - Claims amount and status validation
 - Reconciliation of total claims and incurred amounts
-- Independent verification of generated Excel reporting outputs
+- Verification of generated analytical and reporting outputs
 
 These checks help ensure that the analytical outputs are consistent with the underlying synthetic dataset.
 
@@ -235,7 +286,8 @@ These checks help ensure that the analytical outputs are consistent with the und
 - **No complete rate development:** The pricing-related analyses examine historical claims costs and utilization but do not constitute a complete health insurance rate development or filing.
 - **Limited PMPM decomposition:** Monthly incurred PMPM trends are not fully decomposed into utilization, unit cost, and service mix. Additional analysis of these components would help identify the underlying drivers of healthcare cost changes.
 - **Limited claims completion analysis:** The analysis does not explicitly quantify the estimated versus developed portion of the latest month's incurred claims. Further claims run-out analysis would help assess the maturity and uncertainty of recent PMPM trends.
-- **Development methodology sensitivity:** Arithmetic-average and volume-weighted development factors produce different estimates, particularly for the newest development age. Neither methodology is established as universally superior, and the choice of development approach can affect estimated unpaid claims.
+- **Development methodology sensitivity:** Arithmetic-average and volume-weighted development factors produce different estimates, particularly for the least mature development interval. Neither methodology is established as universally superior, and the choice of development approach can affect estimated unpaid claims.
+- **Statistical modeling limitations:** The R statistical analyses use synthetic data and are illustrative. The models and hypothesis tests are not independently validated for production pricing or predictive use.
 
 ## Tools and Technologies
 
@@ -246,6 +298,14 @@ These checks help ensure that the analytical outputs are consistent with the und
 - NumPy
 - Matplotlib
 - openpyxl
+- R
+- RStudio
+- readr
+- dplyr
+- tidyr
+- ggplot2
+- lubridate
+- moments
 - CSV data processing
 - Excel reporting
 
@@ -253,12 +313,14 @@ These checks help ensure that the analytical outputs are consistent with the und
 
 Potential future extensions include:
 
-- R-based statistical and healthcare claims analysis
 - SAS-based claims processing and actuarial reporting
 - VBA-based Excel reporting automation
 - Additional pricing and medical cost trend analysis
 - Expanded claims valuation and sensitivity analysis
+- PMPM decomposition into utilization, unit cost, and service mix
+- Claims completion analysis and completion-adjusted PMPM trends
+- Larger datasets and additional statistical modeling
 
 ## Disclaimer
 
-This is an independent learning and portfolio project. It demonstrates SQL, Python, and selected health actuarial analytical techniques using synthetic data. It does not represent production work performed for a prior employer and should not be used for actual insurance pricing, financial reporting, or reserve setting.
+This is an independent learning and portfolio project. It demonstrates SQL, Python, R, and selected health actuarial analytical techniques using synthetic data. It does not represent production work performed for a prior employer and should not be used for actual insurance pricing, financial reporting, or reserve setting.
