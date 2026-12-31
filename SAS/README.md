@@ -129,6 +129,10 @@ Monthly incurred PMPM was calculated by dividing monthly incurred claims by mont
 
 A monthly incurred PMPM visualization was also generated using PROC SGPLOT.
 
+### Monthly Incurred PMPM Visualization
+
+![Monthly Incurred PMPM by Line of Business](SAS_Monthly_Incurred_PMPM.png)
+
 ## 8. Service Category Analysis
 
 Claims were analyzed across four service categories:
