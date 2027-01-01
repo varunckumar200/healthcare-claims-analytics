@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates healthcare claims analytics and selected health actuarial techniques using SQL, Python, and R. The analysis uses synthetic health insurance data across three lines of business:
+This project demonstrates healthcare claims analytics and selected health actuarial techniques using **SQL, Python, R, and SAS**. The analysis uses synthetic health insurance data across three lines of business:
 
 - Commercial
 - Medicaid
@@ -23,8 +23,9 @@ The project focuses on analytical techniques relevant to health actuarial **pric
 - Frequency and severity sensitivity analysis
 - Data visualization
 - Automated Excel reporting
+- SAS-based actuarial claims analysis and financial reconciliation
 
-The objective is to demonstrate how SQL, Python, and R can be applied to healthcare claims data to support actuarial analysis and business decision-making.
+The objective is to demonstrate how SQL, Python, R, and SAS can be applied to healthcare claims data to support actuarial analysis and business decision-making.
 
 ## Dataset Overview
 
@@ -85,6 +86,11 @@ healthcare-claims-analytics/
 │
 ├── R/
 │   ├── 01_healthcare_claims_analysis.R
+│   └── README.md
+│
+├── SAS/
+│   ├── 01_healthcare_claims_analytics.sas
+│   ├── SAS_Monthly_Incurred_PMPM.png
 │   └── README.md
 │
 ├── outputs/
@@ -208,6 +214,67 @@ The R component generates visualizations and a CSV sensitivity analysis report.
 
 For additional details on the statistical methodology, script, and generated outputs, see [`R/README.md`](R/README.md).
 
+## SAS Analysis
+
+The SAS component uses SAS 9.4 / SAS Studio to demonstrate healthcare claims processing, actuarial financial analysis, claims valuation techniques, and automated reconciliation.
+
+### Claims Analytics and Financial Analysis
+
+The SAS program includes:
+
+- Importing member, enrollment, and claims datasets
+- Automated data quality checks
+- Claims financial summaries by line of business
+- Total incurred and paid claims analysis
+- Average claim severity
+- Member-month exposure calculations
+- Incurred PMPM
+- Claims utilization per 1,000 member months
+- Monthly incurred claims and PMPM
+- Service category cost and utilization analysis
+- Paid-to-incurred ratios
+- Unpaid claims analysis by claim status
+
+### Paid Claims Development
+
+The SAS analysis also demonstrates:
+
+- Payment lag review
+- Incremental paid claims development triangles
+- Cumulative paid claims development triangles
+- Age-to-age development factors
+- Volume-weighted age-to-age development factors
+- Cumulative development factors
+
+The volume-weighted development factors are calculated using cumulative paid claims across service months.
+
+### Data Quality and Financial Controls
+
+Six automated data quality checks were performed:
+
+1. Duplicate claim IDs
+2. Missing member IDs
+3. Claims without matching member records
+4. Invalid claim amounts
+5. Invalid member-month exposure
+6. Duplicate member-month enrollment records
+
+All six checks returned zero exceptions.
+
+The program also includes a financial reconciliation verifying:
+
+`Total Incurred = Total Paid + Total Unpaid`
+
+All three lines of business reconciled with a $0.00 difference.
+
+### SAS Visualization
+
+The SAS program uses PROC SGPLOT to generate a monthly incurred PMPM visualization.
+
+![Monthly Incurred PMPM by Line of Business](SAS/SAS_Monthly_Incurred_PMPM.png)
+
+For additional details on the SAS methodology, program, analytical outputs, and limitations, see [`SAS/README.md`](SAS/README.md).
+
 ## Key Claims Reconciliation Results
 
 The synthetic claims dataset contains 30,000 claims with total incurred claims of approximately $150.7 million.
@@ -234,6 +301,8 @@ The SQL unpaid claims analysis applies cumulative development factors to estimat
 
 These results are illustrative outputs based on the synthetic dataset and selected development assumptions. They are not production reserve estimates or complete incurred ultimate or IBNR calculations.
 
+**SAS unpaid claims analysis is a separate calculation:** it measures unpaid balances on existing pending claim records. It should not be confused with the SQL development-based illustrative unpaid claims estimates above.
+
 ## Actuarial Applications
 
 The project demonstrates analytical techniques relevant to several areas of health actuarial work.
@@ -253,6 +322,7 @@ The project demonstrates analytical techniques relevant to several areas of heal
 - Calculate cumulative development factors.
 - Apply development factors to estimate illustrative unpaid claims.
 - Evaluate the potential impact of claims reporting and payment patterns on observed results.
+- Reconcile incurred, paid, and unpaid amounts.
 
 ### Cost of Care and Medical Economics
 
@@ -275,6 +345,7 @@ The project incorporates validation and reconciliation checks, including:
 - Claims amount and status validation
 - Reconciliation of total claims and incurred amounts
 - Verification of generated analytical and reporting outputs
+- LOB-level incurred, paid, and unpaid financial reconciliation
 
 These checks help ensure that the analytical outputs are consistent with the underlying synthetic dataset.
 
@@ -289,6 +360,7 @@ These checks help ensure that the analytical outputs are consistent with the und
 - **Limited PMPM decomposition:** Monthly incurred PMPM trends are not fully decomposed into utilization, unit cost, and service mix. Additional analysis of these components would help identify the underlying drivers of healthcare cost changes.
 - **Limited claims completion analysis:** The analysis does not explicitly quantify the estimated versus developed portion of the latest month's incurred claims. Further claims run-out analysis would help assess the maturity and uncertainty of recent PMPM trends.
 - **Development methodology sensitivity:** Arithmetic-average and volume-weighted development factors produce different estimates, particularly for the least mature development interval. Neither methodology is established as universally superior, and the choice of development approach can affect estimated unpaid claims.
+- **SAS paid claims development limitations:** The SAS synthetic data contains observations through development month 6 for every service month. Its development factors are illustrative and should not be interpreted as validated ultimate claims projections. The SAS dataset also lacks a separate claim reporting date, preventing independent measurement of IBNR.
 - **Statistical modeling limitations:** The R statistical analyses use synthetic data and are illustrative. The models and hypothesis tests are not independently validated for production pricing or predictive use.
 
 ## Tools and Technologies
@@ -308,6 +380,13 @@ These checks help ensure that the analytical outputs are consistent with the und
 - ggplot2
 - lubridate
 - moments
+- SAS 9.4
+- SAS Studio
+- PROC SQL
+- DATA steps
+- PROC MEANS
+- PROC FREQ
+- PROC SGPLOT
 - CSV data processing
 - Excel reporting
 
@@ -315,7 +394,6 @@ These checks help ensure that the analytical outputs are consistent with the und
 
 Potential future extensions include:
 
-- SAS-based claims processing and actuarial reporting
 - VBA-based Excel reporting automation
 - Additional pricing and medical cost trend analysis
 - Expanded claims valuation and sensitivity analysis
@@ -325,4 +403,4 @@ Potential future extensions include:
 
 ## Disclaimer
 
-This is an independent learning and portfolio project. It demonstrates SQL, Python, R, and selected health actuarial analytical techniques using synthetic data. It does not represent production work performed for a prior employer and should not be used for actual insurance pricing, financial reporting, or reserve setting.
+This is an independent learning and portfolio project. It demonstrates SQL, Python, R, SAS, and selected health actuarial analytical techniques using synthetic data. It does not represent production work performed for a prior employer and should not be used for actual insurance pricing, financial reporting, or reserve setting.
